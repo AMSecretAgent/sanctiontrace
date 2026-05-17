@@ -1,0 +1,1266 @@
+{
+  "money-laundering": {
+    "nodes": [
+      {
+        "id": "money-laundering",
+        "label": "Money Laundering",
+        "description": [
+          "Legislation designed to combat money laundering.",
+          "The process of concealing the origins of illegally obtained money.",
+          "Indicates that the source category includes the target as a subtopic.",
+          "The concealment of the origins of illegally obtained money.",
+          "The concealment of the origins of illegally obtained money, linked to PEP-specific compliance legislation.",
+          "Indicates that the source actively works against or seeks to prevent the target.",
+          "Facilitators use typologies to launder money.",
+          "PEP-specific compliance legislation addresses the link to money laundering."
+        ],
+        "type": "center"
+      },
+      {
+        "id": "government-corruption",
+        "label": "Government Corruption",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "european-union-law",
+        "label": "European Union Law",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "asset-forfeiture",
+        "label": "Asset Forfeiture",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "terrorism-and-illicit-finance",
+        "label": "Terrorism And Illicit Finance",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "sanctions-programs-and-country-information",
+        "label": "Sanctions Programs And Country Information",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "financial-sanctions",
+        "label": "Financial Sanctions",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "terrorist-finance-tracking-program",
+        "label": "Terrorist Finance Tracking Program",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "labor-trafficking",
+        "label": "Labor Trafficking",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "2014-fincen-advisory",
+        "label": "2014 Fincen Advisory",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "associate",
+        "label": "Associate",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "human-trafficking-and-migrant-smuggling:-understanding-the-difference-document",
+        "label": "Human Trafficking And Migrant Smuggling: Understanding The Difference Document",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "suspicious-transactions",
+        "label": "Suspicious Transactions",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      }
+    ],
+    "edges": [
+      {
+        "from": "money-laundering",
+        "to": "government-corruption",
+        "weight": 2
+      },
+      {
+        "from": "money-laundering",
+        "to": "european-union-law",
+        "weight": 2
+      },
+      {
+        "from": "money-laundering",
+        "to": "asset-forfeiture",
+        "weight": 2
+      },
+      {
+        "from": "money-laundering",
+        "to": "terrorism-and-illicit-finance",
+        "weight": 2
+      },
+      {
+        "from": "money-laundering",
+        "to": "sanctions-programs-and-country-information",
+        "weight": 2
+      },
+      {
+        "from": "money-laundering",
+        "to": "financial-sanctions",
+        "weight": 2
+      },
+      {
+        "from": "money-laundering",
+        "to": "terrorist-finance-tracking-program",
+        "weight": 2
+      },
+      {
+        "from": "money-laundering",
+        "to": "labor-trafficking",
+        "weight": 1
+      },
+      {
+        "from": "money-laundering",
+        "to": "2014-fincen-advisory",
+        "weight": 1
+      },
+      {
+        "from": "money-laundering",
+        "to": "associate",
+        "weight": 1
+      },
+      {
+        "from": "money-laundering",
+        "to": "human-trafficking-and-migrant-smuggling:-understanding-the-difference-document",
+        "weight": 1
+      },
+      {
+        "from": "money-laundering",
+        "to": "suspicious-transactions",
+        "weight": 1
+      }
+    ],
+    "center": "money-laundering"
+  },
+  "ofac": {
+    "nodes": [
+      {
+        "id": "ofac",
+        "label": "Ofac",
+        "description": [
+          "Indicates that the source organization is responsible for managing or enforcing the target policy or program.",
+          "Office of Foreign Assets Control, a financial intelligence and enforcement agency of the U.S. Treasury Department."
+        ],
+        "type": "center"
+      },
+      {
+        "id": "asset-forfeiture",
+        "label": "Asset Forfeiture",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "terrorism-and-illicit-finance",
+        "label": "Terrorism And Illicit Finance",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "sanctions-programs-and-country-information",
+        "label": "Sanctions Programs And Country Information",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "financial-sanctions",
+        "label": "Financial Sanctions",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "careers",
+        "label": "Careers",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "terrorist-finance-tracking-program",
+        "label": "Terrorist Finance Tracking Program",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "multilateral-development-banks",
+        "label": "Multilateral Development Banks",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "state,-local,-and-tribal-governments",
+        "label": "State, Local, And Tribal Governments",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "g-20",
+        "label": "G 20",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      }
+    ],
+    "edges": [
+      {
+        "from": "ofac",
+        "to": "asset-forfeiture",
+        "weight": 1
+      },
+      {
+        "from": "ofac",
+        "to": "terrorism-and-illicit-finance",
+        "weight": 1
+      },
+      {
+        "from": "ofac",
+        "to": "sanctions-programs-and-country-information",
+        "weight": 1
+      },
+      {
+        "from": "ofac",
+        "to": "financial-sanctions",
+        "weight": 1
+      },
+      {
+        "from": "ofac",
+        "to": "careers",
+        "weight": 1
+      },
+      {
+        "from": "ofac",
+        "to": "terrorist-finance-tracking-program",
+        "weight": 1
+      },
+      {
+        "from": "ofac",
+        "to": "multilateral-development-banks",
+        "weight": 1
+      },
+      {
+        "from": "ofac",
+        "to": "state,-local,-and-tribal-governments",
+        "weight": 1
+      },
+      {
+        "from": "ofac",
+        "to": "g-20",
+        "weight": 1
+      }
+    ],
+    "center": "ofac"
+  },
+  "iran": {
+    "nodes": [
+      {
+        "id": "iran",
+        "label": "Iran",
+        "description": [
+          "A network provides components to a country.",
+          "A country in Western Asia."
+        ],
+        "type": "center"
+      },
+      {
+        "id": "webcasts-section",
+        "label": "Webcasts Section",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "savings-bonds-section",
+        "label": "Savings Bonds Section",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "report-scam-attempts-section",
+        "label": "Report Scam Attempts Section",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "economic-fury",
+        "label": "Economic Fury",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "islamic-revolutionary-guard-corps",
+        "label": "Islamic Revolutionary Guard Corps",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "sources-and-uses-table",
+        "label": "Sources And Uses Table",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "financial-institutions-section",
+        "label": "Financial Institutions Section",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "businesses-section",
+        "label": "Businesses Section",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "insurance-sector",
+        "label": "Insurance Sector",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "convening-with-state-insurance-commissioners",
+        "label": "Convening With State Insurance Commissioners",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "testimonies-section",
+        "label": "Testimonies Section",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "private-credit",
+        "label": "Private Credit",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      }
+    ],
+    "edges": [
+      {
+        "from": "iran",
+        "to": "webcasts-section",
+        "weight": 1
+      },
+      {
+        "from": "iran",
+        "to": "savings-bonds-section",
+        "weight": 1
+      },
+      {
+        "from": "iran",
+        "to": "report-scam-attempts-section",
+        "weight": 1
+      },
+      {
+        "from": "iran",
+        "to": "economic-fury",
+        "weight": 1
+      },
+      {
+        "from": "iran",
+        "to": "islamic-revolutionary-guard-corps",
+        "weight": 1
+      },
+      {
+        "from": "iran",
+        "to": "sources-and-uses-table",
+        "weight": 1
+      },
+      {
+        "from": "iran",
+        "to": "financial-institutions-section",
+        "weight": 1
+      },
+      {
+        "from": "iran",
+        "to": "businesses-section",
+        "weight": 1
+      },
+      {
+        "from": "iran",
+        "to": "insurance-sector",
+        "weight": 1
+      },
+      {
+        "from": "iran",
+        "to": "convening-with-state-insurance-commissioners",
+        "weight": 1
+      },
+      {
+        "from": "iran",
+        "to": "testimonies-section",
+        "weight": 1
+      },
+      {
+        "from": "iran",
+        "to": "private-credit",
+        "weight": 1
+      }
+    ],
+    "center": "iran"
+  },
+  "sanctions": {
+    "nodes": [
+      {
+        "id": "sanctions",
+        "label": "Sanctions",
+        "description": [
+          "Indicates that the source utilizes the target as a tool or method.",
+          "Penalties imposed to compel compliance with international law.",
+          "The Office of Foreign Assets Control issues sanctions.",
+          "The sanctions target the Sudanese Armed Forces.",
+          "The sanctions hold accountable those who caused immense suffering for the Sudanese people.",
+          "Entities enable Russia to evade sanctions.",
+          "Indicates that the source category includes the target as a subtopic.",
+          "The sanctions are being taken pursuant to Executive Order 14098.",
+          "Penalties imposed by one country on another to compel a change in policy.",
+          "The sanctions target Sudan Master Technology.",
+          "Economic and trade penalties imposed by the U.S. government to target those responsible for undermining peace, security, and stability in Sudan.",
+          "The sanctions target Al Junaid Multi Activities Co Ltd.",
+          "Executive Order 14098 authorizes sanctions.",
+          "The sanctions target Defense Industries System."
+        ],
+        "type": "center"
+      },
+      {
+        "id": "asset-forfeiture",
+        "label": "Asset Forfeiture",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "terrorism-and-illicit-finance",
+        "label": "Terrorism And Illicit Finance",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "sanctions-programs-and-country-information",
+        "label": "Sanctions Programs And Country Information",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "financial-sanctions",
+        "label": "Financial Sanctions",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "terrorist-finance-tracking-program",
+        "label": "Terrorist Finance Tracking Program",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "power-struggle",
+        "label": "Power Struggle",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "non-arab-civilians",
+        "label": "Non Arab Civilians",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "west-darfur",
+        "label": "West Darfur",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "general-abdel-fattah-al-burhan",
+        "label": "General Abdel Fattah Al Burhan",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "janet-l.-yellen",
+        "label": "Janet L. Yellen",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "darfur",
+        "label": "Darfur",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "security",
+        "label": "Security",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      }
+    ],
+    "edges": [
+      {
+        "from": "sanctions",
+        "to": "asset-forfeiture",
+        "weight": 2
+      },
+      {
+        "from": "sanctions",
+        "to": "terrorism-and-illicit-finance",
+        "weight": 2
+      },
+      {
+        "from": "sanctions",
+        "to": "sanctions-programs-and-country-information",
+        "weight": 2
+      },
+      {
+        "from": "sanctions",
+        "to": "financial-sanctions",
+        "weight": 2
+      },
+      {
+        "from": "sanctions",
+        "to": "terrorist-finance-tracking-program",
+        "weight": 2
+      },
+      {
+        "from": "sanctions",
+        "to": "power-struggle",
+        "weight": 1
+      },
+      {
+        "from": "sanctions",
+        "to": "non-arab-civilians",
+        "weight": 1
+      },
+      {
+        "from": "sanctions",
+        "to": "west-darfur",
+        "weight": 1
+      },
+      {
+        "from": "sanctions",
+        "to": "general-abdel-fattah-al-burhan",
+        "weight": 1
+      },
+      {
+        "from": "sanctions",
+        "to": "janet-l.-yellen",
+        "weight": 1
+      },
+      {
+        "from": "sanctions",
+        "to": "darfur",
+        "weight": 1
+      },
+      {
+        "from": "sanctions",
+        "to": "security",
+        "weight": 1
+      }
+    ],
+    "center": "sanctions"
+  },
+  "sanctions-violations": {
+    "nodes": [
+      {
+        "id": "sanctions-violations",
+        "label": "Sanctions Violations",
+        "description": [
+          "Whistleblower tips concern sanctions violations.",
+          "Acts that violate economic or political sanctions."
+        ],
+        "type": "center"
+      },
+      {
+        "id": "center-for-financial-management-",
+        "label": "Center For Financial Management ",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "whistleblowing-and-financial-integrity",
+        "label": "Whistleblowing And Financial Integrity",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "economic-fury",
+        "label": "Economic Fury",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "real-estate",
+        "label": "Real Estate",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "bureau-of-engraving-and-printing",
+        "label": "Bureau Of Engraving And Printing",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "currency-and-coins",
+        "label": "Currency And Coins",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "shared-services-program-",
+        "label": "Shared Services Program ",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "lost-or-expired-check",
+        "label": "Lost Or Expired Check",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "refund",
+        "label": "Refund",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "historic-treasury-building",
+        "label": "Historic Treasury Building",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "applications",
+        "label": "Applications",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "private-credit",
+        "label": "Private Credit",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      }
+    ],
+    "edges": [
+      {
+        "from": "sanctions-violations",
+        "to": "center-for-financial-management-",
+        "weight": 1
+      },
+      {
+        "from": "sanctions-violations",
+        "to": "whistleblowing-and-financial-integrity",
+        "weight": 1
+      },
+      {
+        "from": "sanctions-violations",
+        "to": "economic-fury",
+        "weight": 1
+      },
+      {
+        "from": "sanctions-violations",
+        "to": "real-estate",
+        "weight": 1
+      },
+      {
+        "from": "sanctions-violations",
+        "to": "bureau-of-engraving-and-printing",
+        "weight": 1
+      },
+      {
+        "from": "sanctions-violations",
+        "to": "currency-and-coins",
+        "weight": 1
+      },
+      {
+        "from": "sanctions-violations",
+        "to": "shared-services-program-",
+        "weight": 1
+      },
+      {
+        "from": "sanctions-violations",
+        "to": "lost-or-expired-check",
+        "weight": 1
+      },
+      {
+        "from": "sanctions-violations",
+        "to": "refund",
+        "weight": 1
+      },
+      {
+        "from": "sanctions-violations",
+        "to": "historic-treasury-building",
+        "weight": 1
+      },
+      {
+        "from": "sanctions-violations",
+        "to": "applications",
+        "weight": 1
+      },
+      {
+        "from": "sanctions-violations",
+        "to": "private-credit",
+        "weight": 1
+      }
+    ],
+    "center": "sanctions-violations"
+  },
+  "gold-laundering-scheme": {
+    "nodes": [
+      {
+        "id": "gold-laundering-scheme",
+        "label": "Gold Laundering Scheme",
+        "description": [
+          "The gold laundering scheme converts payments from Russian-origin gold sales into cryptocurrencies.",
+          "Mu Xiaolu engaged in a gold laundering scheme.",
+          "Complex, multi-layered scheme to convert payments from Russian-origin gold sales into fiat currency and cryptocurrencies."
+        ],
+        "type": "center"
+      },
+      {
+        "id": "u.s.-and-foreign-electronics",
+        "label": "U.S. And Foreign Electronics",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "mayak",
+        "label": "Mayak",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "high-priority-hs-code-goods",
+        "label": "High Priority Hs Code Goods",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "ooo-tav",
+        "label": "Ooo Tav",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "machines-for-reception,-conversion,-and-transmission-of-data",
+        "label": "Machines For Reception, Conversion, And Transmission Of Data",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "technology-sector",
+        "label": "Technology Sector",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "e.o.-14024",
+        "label": "E.O. 14024",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "russia",
+        "label": "Russia",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "europe",
+        "label": "Europe",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "u.s.-made-goods",
+        "label": "U.S. Made Goods",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "transportation-sector",
+        "label": "Transportation Sector",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "aleksandr-vasilyevich-tanchev",
+        "label": "Aleksandr Vasilyevich Tanchev",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      }
+    ],
+    "edges": [
+      {
+        "from": "gold-laundering-scheme",
+        "to": "u.s.-and-foreign-electronics",
+        "weight": 1
+      },
+      {
+        "from": "gold-laundering-scheme",
+        "to": "mayak",
+        "weight": 1
+      },
+      {
+        "from": "gold-laundering-scheme",
+        "to": "high-priority-hs-code-goods",
+        "weight": 1
+      },
+      {
+        "from": "gold-laundering-scheme",
+        "to": "ooo-tav",
+        "weight": 1
+      },
+      {
+        "from": "gold-laundering-scheme",
+        "to": "machines-for-reception,-conversion,-and-transmission-of-data",
+        "weight": 1
+      },
+      {
+        "from": "gold-laundering-scheme",
+        "to": "technology-sector",
+        "weight": 1
+      },
+      {
+        "from": "gold-laundering-scheme",
+        "to": "e.o.-14024",
+        "weight": 1
+      },
+      {
+        "from": "gold-laundering-scheme",
+        "to": "russia",
+        "weight": 1
+      },
+      {
+        "from": "gold-laundering-scheme",
+        "to": "europe",
+        "weight": 1
+      },
+      {
+        "from": "gold-laundering-scheme",
+        "to": "u.s.-made-goods",
+        "weight": 1
+      },
+      {
+        "from": "gold-laundering-scheme",
+        "to": "transportation-sector",
+        "weight": 1
+      },
+      {
+        "from": "gold-laundering-scheme",
+        "to": "aleksandr-vasilyevich-tanchev",
+        "weight": 1
+      }
+    ],
+    "center": "gold-laundering-scheme"
+  },
+  "fincen-114": {
+    "nodes": [
+      {
+        "id": "fincen-114",
+        "label": "Fincen 114",
+        "description": [
+          "Fincen 114 is a form related to the Bank Secrecy Act.",
+          "A form related to the Bank Secrecy Act."
+        ],
+        "type": "center"
+      },
+      {
+        "id": "center-for-financial-management-",
+        "label": "Center For Financial Management ",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "whistleblowing-and-financial-integrity",
+        "label": "Whistleblowing And Financial Integrity",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "economic-fury",
+        "label": "Economic Fury",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "real-estate",
+        "label": "Real Estate",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "bureau-of-engraving-and-printing",
+        "label": "Bureau Of Engraving And Printing",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "currency-and-coins",
+        "label": "Currency And Coins",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "shared-services-program-",
+        "label": "Shared Services Program ",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "lost-or-expired-check",
+        "label": "Lost Or Expired Check",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "refund",
+        "label": "Refund",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "historic-treasury-building",
+        "label": "Historic Treasury Building",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "applications",
+        "label": "Applications",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "private-credit",
+        "label": "Private Credit",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      }
+    ],
+    "edges": [
+      {
+        "from": "fincen-114",
+        "to": "center-for-financial-management-",
+        "weight": 1
+      },
+      {
+        "from": "fincen-114",
+        "to": "whistleblowing-and-financial-integrity",
+        "weight": 1
+      },
+      {
+        "from": "fincen-114",
+        "to": "economic-fury",
+        "weight": 1
+      },
+      {
+        "from": "fincen-114",
+        "to": "real-estate",
+        "weight": 1
+      },
+      {
+        "from": "fincen-114",
+        "to": "bureau-of-engraving-and-printing",
+        "weight": 1
+      },
+      {
+        "from": "fincen-114",
+        "to": "currency-and-coins",
+        "weight": 1
+      },
+      {
+        "from": "fincen-114",
+        "to": "shared-services-program-",
+        "weight": 1
+      },
+      {
+        "from": "fincen-114",
+        "to": "lost-or-expired-check",
+        "weight": 1
+      },
+      {
+        "from": "fincen-114",
+        "to": "refund",
+        "weight": 1
+      },
+      {
+        "from": "fincen-114",
+        "to": "historic-treasury-building",
+        "weight": 1
+      },
+      {
+        "from": "fincen-114",
+        "to": "applications",
+        "weight": 1
+      },
+      {
+        "from": "fincen-114",
+        "to": "private-credit",
+        "weight": 1
+      }
+    ],
+    "center": "fincen-114"
+  },
+  "additional-sanctions-lists": {
+    "nodes": [
+      {
+        "id": "additional-sanctions-lists",
+        "label": "Additional Sanctions Lists",
+        "description": [
+          "Indicates that the source includes the target as a component or related item.",
+          "Other sanctions lists beyond the primary ones.",
+          "Other lists of entities subject to sanctions."
+        ],
+        "type": "center"
+      },
+      {
+        "id": "asset-forfeiture",
+        "label": "Asset Forfeiture",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "terrorism-and-illicit-finance",
+        "label": "Terrorism And Illicit Finance",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "sanctions-programs-and-country-information",
+        "label": "Sanctions Programs And Country Information",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "financial-sanctions",
+        "label": "Financial Sanctions",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "terrorist-finance-tracking-program",
+        "label": "Terrorist Finance Tracking Program",
+        "description": [],
+        "type": "neighbor",
+        "weight": 2
+      },
+      {
+        "id": "search-ofac's-sanctions-lists",
+        "label": "Search Ofac'S Sanctions Lists",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "advanced-search",
+        "label": "Advanced Search",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "exchange-rate-analysis",
+        "label": "Exchange Rate Analysis",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "careers",
+        "label": "Careers",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "multilateral-development-banks",
+        "label": "Multilateral Development Banks",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "state,-local,-and-tribal-governments",
+        "label": "State, Local, And Tribal Governments",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      },
+      {
+        "id": "g-20",
+        "label": "G 20",
+        "description": [],
+        "type": "neighbor",
+        "weight": 1
+      }
+    ],
+    "edges": [
+      {
+        "from": "additional-sanctions-lists",
+        "to": "asset-forfeiture",
+        "weight": 2
+      },
+      {
+        "from": "additional-sanctions-lists",
+        "to": "terrorism-and-illicit-finance",
+        "weight": 2
+      },
+      {
+        "from": "additional-sanctions-lists",
+        "to": "sanctions-programs-and-country-information",
+        "weight": 2
+      },
+      {
+        "from": "additional-sanctions-lists",
+        "to": "financial-sanctions",
+        "weight": 2
+      },
+      {
+        "from": "additional-sanctions-lists",
+        "to": "terrorist-finance-tracking-program",
+        "weight": 2
+      },
+      {
+        "from": "additional-sanctions-lists",
+        "to": "search-ofac's-sanctions-lists",
+        "weight": 1
+      },
+      {
+        "from": "additional-sanctions-lists",
+        "to": "advanced-search",
+        "weight": 1
+      },
+      {
+        "from": "additional-sanctions-lists",
+        "to": "exchange-rate-analysis",
+        "weight": 1
+      },
+      {
+        "from": "additional-sanctions-lists",
+        "to": "careers",
+        "weight": 1
+      },
+      {
+        "from": "additional-sanctions-lists",
+        "to": "multilateral-development-banks",
+        "weight": 1
+      },
+      {
+        "from": "additional-sanctions-lists",
+        "to": "state,-local,-and-tribal-governments",
+        "weight": 1
+      },
+      {
+        "from": "additional-sanctions-lists",
+        "to": "g-20",
+        "weight": 1
+      }
+    ],
+    "center": "additional-sanctions-lists"
+  }
+}

@@ -1,0 +1,14 @@
+.env
+venv/
+__pycache__/
+data/raw/
+*.pyc
+
+# =============================================================
+# LARGE GENERATED DATA (vector stores, indices, sqlite caches)
+# =============================================================
+data/processed/
+*.sqlite3
+*.sqlite
+*.db
+chroma.sqlite3

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "q01",
+    "question": "What does the acronym FinCEN stand for, and which US government department is it part of?",
+    "ground_truth": "FinCEN stands for the Financial Crimes Enforcement Network. It is a bureau of the U.S. Department of the Treasury responsible for safeguarding the financial system from illicit use and combating money laundering and terrorist financing.",
+    "difficulty": "1-hop"
+  },
+  {
+    "id": "q02",
+    "question": "What is the dollar threshold above which US financial institutions must file a Currency Transaction Report (CTR)?",
+    "ground_truth": "US financial institutions must file a Currency Transaction Report for any cash transaction exceeding $10,000 in a single business day, as required under the Bank Secrecy Act.",
+    "difficulty": "1-hop"
+  },
+  {
+    "id": "q03",
+    "question": "Under which US law must financial institutions file Suspicious Activity Reports (SARs) and maintain anti-money laundering programs?",
+    "ground_truth": "The Bank Secrecy Act (BSA), originally enacted in 1970 and significantly expanded by the USA PATRIOT Act of 2001, requires financial institutions to file Suspicious Activity Reports and maintain AML compliance programs.",
+    "difficulty": "1-hop"
+  },
+  {
+    "id": "q04",
+    "question": "What does OFAC stand for and which sanctions list does it maintain?",
+    "ground_truth": "OFAC stands for the Office of Foreign Assets Control, part of the US Treasury. It maintains the Specially Designated Nationals and Blocked Persons List (SDN List), which identifies individuals and entities subject to US economic sanctions.",
+    "difficulty": "1-hop"
+  },
+  {
+    "id": "q05",
+    "question": "What is a Politically Exposed Person (PEP) in anti-money laundering compliance?",
+    "ground_truth": "A Politically Exposed Person is an individual who holds, or has held, a prominent public position such as a senior government official, judicial figure, military officer, or executive of a state-owned enterprise. PEPs are subject to enhanced due diligence due to their increased risk of involvement in bribery or corruption.",
+    "difficulty": "1-hop"
+  },
+  {
+    "id": "q06",
+    "question": "What is hawala?",
+    "ground_truth": "Hawala is an informal value transfer system originating in South Asia and the Middle East. Funds are moved through trusted intermediaries (hawaladars) without physical cash movement, often outside formal banking, making it attractive for both legitimate remittances and money laundering or terrorist financing.",
+    "difficulty": "1-hop"
+  },
+  {
+    "id": "q07",
+    "question": "What is structuring (also known as smurfing) in financial crime?",
+    "ground_truth": "Structuring is the practice of breaking large cash transactions into smaller amounts, each below the $10,000 Currency Transaction Report threshold, to avoid triggering reporting requirements. It is a federal crime under the Bank Secrecy Act.",
+    "difficulty": "1-hop"
+  },
+  {
+    "id": "q08",
+    "question": "What is a shell corporation and why is it a concern for financial crime compliance?",
+    "ground_truth": "A shell corporation is a company that exists only on paper with no significant assets or active business operations. They are commonly used to conceal beneficial ownership, launder money, evade sanctions, and avoid taxes, making them a major focus of AML enforcement.",
+    "difficulty": "1-hop"
+  },
+  {
+    "id": "q09",
+    "question": "Who is Sam Bankman-Fried and what was he convicted of?",
+    "ground_truth": "Sam Bankman-Fried is the founder of the cryptocurrency exchange FTX and the trading firm Alameda Research. In 2023 he was convicted of multiple counts of wire fraud, securities fraud, and conspiracy related to the collapse of FTX, and in 2024 was sentenced to 25 years in prison.",
+    "difficulty": "1-hop"
+  },
+  {
+    "id": "q10",
+    "question": "What was the Panama Papers leak?",
+    "ground_truth": "The Panama Papers was a 2016 leak of approximately 11.5 million documents from Panamanian law firm Mossack Fonseca, revealing how wealthy individuals, public officials, and politicians worldwide used offshore shell companies to evade taxes, launder money, and conceal assets. The leak was investigated by the International Consortium of Investigative Journalists (ICIJ).",
+    "difficulty": "1-hop"
+  },
+  {
+    "id": "q11",
+    "question": "What is the relationship between FinCEN and the Bank Secrecy Act, and what specific filings does FinCEN administer?",
+    "ground_truth": "FinCEN is the primary administrator of the Bank Secrecy Act. It collects and analyzes Suspicious Activity Reports (SARs), Currency Transaction Reports (CTRs), Reports of Foreign Bank and Financial Accounts (FBARs), and Reports of International Transportation of Currency or Monetary Instruments (CMIRs), making them available to law enforcement and regulators.",
+    "difficulty": "2-hop"
+  },
+  {
+    "id": "q12",
+    "question": "Which cryptocurrency mixing service did the US Treasury sanction in 2022, and which state-sponsored hacker group was a primary user?",
+    "ground_truth": "OFAC sanctioned Tornado Cash in August 2022 for facilitating the laundering of more than $7 billion in virtual currency since 2019, including over $455 million stolen by the Lazarus Group, a North Korean state-sponsored hacking organization.",
+    "difficulty": "2-hop"
+  },
+  {
+    "id": "q13",
+    "question": "What is the Magnitsky Act, who is it named after, and what does it authorize?",
+    "ground_truth": "The Magnitsky Act, passed in 2012 and expanded by the Global Magnitsky Act in 2016, is named after Russian tax accountant Sergei Magnitsky, who died in Russian custody after exposing tax fraud. It authorizes the US to sanction foreign individuals responsible for human rights violations or significant corruption, freezing their US assets and banning their entry to the United States.",
+    "difficulty": "2-hop"
+  },
+  {
+    "id": "q14",
+    "question": "What is the FATF and what are the consequences of being placed on its grey list?",
+    "ground_truth": "The Financial Action Task Force is an intergovernmental body that sets international standards for combating money laundering and terrorist financing. Countries on its grey list (officially Jurisdictions under Increased Monitoring) face enhanced due diligence by foreign banks, reduced foreign investment, and potential economic consequences, while remaining committed to addressing identified deficiencies.",
+    "difficulty": "2-hop"
+  },
+  {
+    "id": "q15",
+    "question": "How does Iran's shadow banking network use the UAE to evade sanctions according to FinCEN?",
+    "ground_truth": "FinCEN's 2025 Financial Trend Analysis identified approximately $9 billion in Iranian shadow banking activity in 2024, with networks connecting Iran-based exchange houses to foreign front companies most prominently through the United Arab Emirates, Hong Kong, and Singapore. These networks help Iran evade sanctions, sell oil, fund terrorist proxies, and support its military programs.",
+    "difficulty": "2-hop"
+  },
+  {
+    "id": "q16",
+    "question": "What was Wirecard, where was it headquartered, and what type of fraud caused its 2020 collapse?",
+    "ground_truth": "Wirecard was a German payment processor headquartered in Munich. In 2020 it collapsed after admitting that €1.9 billion of cash reported on its balance sheet did not exist, leading to insolvency proceedings. CEO Markus Braun was arrested and charged with accounting fraud, market manipulation, and embezzlement.",
+    "difficulty": "2-hop"
+  },
+  {
+    "id": "q17",
+    "question": "How does the Danske Bank money laundering scandal connect Estonia and Russia?",
+    "ground_truth": "Between 2007 and 2015, approximately €200 billion in suspicious transactions flowed through Danske Bank's Estonian branch, much of it tied to non-resident Russian and ex-Soviet customers. The bank's compliance failures allowed proceeds linked to Russian money laundering, sanctions evasion, and possibly the death of Sergei Magnitsky to move into the EU financial system.",
+    "difficulty": "2-hop"
+  },
+  {
+    "id": "q18",
+    "question": "What is trade-based money laundering (TBML), and what are common red flags identified by FinCEN?",
+    "ground_truth": "Trade-based money laundering is the disguising of criminal proceeds through trade transactions. Common FinCEN-identified red flags include over- or under-invoicing of goods, multiple invoicing for the same shipment, falsely described goods, shipments inconsistent with the business profile, third-party payments from high-risk jurisdictions, and round-dollar transactions.",
+    "difficulty": "2-hop"
+  },
+  {
+    "id": "q19",
+    "question": "What was the 1MDB scandal and which country's sovereign wealth fund was at its center?",
+    "ground_truth": "The 1MDB scandal involved 1Malaysia Development Berhad, Malaysia's state investment fund, from which an estimated $4.5 billion was stolen between 2009 and 2015. Funds were laundered through US banks and used to buy luxury real estate, yachts, art, and to finance Hollywood films. Malaysian Prime Minister Najib Razak was convicted in connection with the scheme.",
+    "difficulty": "2-hop"
+  },
+  {
+    "id": "q20",
+    "question": "Following Russia's 2022 invasion of Ukraine, what red flags did FinCEN identify for Russian sanctions evasion?",
+    "ground_truth": "FinCEN identified red flags including transactions involving newly formed shell companies in third countries, sudden ownership transfers to family members or associates around the invasion date, real estate and luxury asset purchases by Russian elites, use of correspondent banking relationships in non-sanctioning jurisdictions, and unusual transactions through Cyprus, UAE, and other intermediary hubs.",
+    "difficulty": "2-hop"
+  },
+  {
+    "id": "q21",
+    "question": "Trace how ransomware payments are laundered: what cryptocurrencies are commonly demanded, which mixing services has Treasury sanctioned, and which countries are typically associated with the perpetrators?",
+    "ground_truth": "Ransomware groups typically demand payment in Bitcoin or anonymity-enhanced cryptocurrencies like Monero. Proceeds are then laundered through cryptocurrency mixers such as Tornado Cash and Blender.io, both sanctioned by OFAC. Many ransomware groups, including Conti, REvil, and Lazarus Group affiliates, are linked to Russia and North Korea.",
+    "difficulty": "3-hop"
+  },
+  {
+    "id": "q22",
+    "question": "In the 1MDB scandal, which Malaysian Prime Minister was implicated, which US investment bank's role was central, and where did the laundered money flow?",
+    "ground_truth": "Prime Minister Najib Razak was implicated and later convicted. Goldman Sachs was central, having arranged $6.5 billion in bond offerings for 1MDB and pleading guilty in 2020 to violations of the Foreign Corrupt Practices Act. Stolen funds flowed through US, Swiss, and Singaporean banks and were used to purchase luxury real estate in New York, London, and Los Angeles, art, yachts, and to finance the film 'The Wolf of Wall Street.'",
+    "difficulty": "3-hop"
+  },
+  {
+    "id": "q23",
+    "question": "For Russian oligarchs identified in FinCEN's 2022 BSA analysis, what asset transfer techniques were used, what role did Cyprus play, and what red flags should financial institutions monitor?",
+    "ground_truth": "FinCEN found Russian oligarchs transferred ownership of assets to children, business associates, and family members around the February 24, 2022 invasion date. Cyprus-based companies were frequently used as transfer destinations to obscure ownership. Red flags include sudden ownership changes around the invasion date, large wire transfers to children studying in the US for real estate or luxury purchases, and use of shell companies in known intermediary jurisdictions.",
+    "difficulty": "3-hop"
+  },
+  {
+    "id": "q24",
+    "question": "Trace ISIS financing: how does ISIS generate revenue, which FinCEN advisory addresses ISIS, and which jurisdictions are used to move ISIS funds?",
+    "ground_truth": "ISIS generates revenue through kidnapping for ransom, extortion, taxation (zakat), donations from international supporters, and historically through oil and antiquities sales. FinCEN's 2025 ISIS advisory (FinCEN-Advisory-ISIS) addresses this. Funds move through hawala networks, particularly through the al-Hol camp in Syria, with Turkey, Lebanon, and Gulf states serving as conduits.",
+    "difficulty": "3-hop"
+  },
+  {
+    "id": "q25",
+    "question": "For the FTX collapse: what was Alameda Research's relationship to FTX, what financial misconduct occurred, and what charges did Sam Bankman-Fried face?",
+    "ground_truth": "Alameda Research was a trading firm founded by Sam Bankman-Fried that shared common ownership with the FTX cryptocurrency exchange. FTX customer deposits were secretly transferred to Alameda for proprietary trading and loans, including loans to executives. When market conditions worsened in late 2022, FTX could not meet customer withdrawals and collapsed. Bankman-Fried was convicted in 2023 of wire fraud, securities fraud, commodities fraud, and money laundering conspiracy.",
+    "difficulty": "3-hop"
+  },
+  {
+    "id": "q26",
+    "question": "For real estate money laundering in the US: what FinCEN Geographic Targeting Orders (GTOs) exist, which US cities are covered, and what beneficial ownership information must title companies report?",
+    "ground_truth": "FinCEN's Real Estate GTOs require title insurance companies to report the beneficial owners of legal entities making all-cash purchases of residential real estate above specified thresholds. Originally launched in 2016 for Manhattan and Miami-Dade, they have expanded to cover Los Angeles, San Francisco, San Diego, Honolulu, Boston, Chicago, Dallas, and several Texas metros. Reportable details include the natural person beneficially owning the buyer entity, transaction value, and property address.",
+    "difficulty": "3-hop"
+  },
+  {
+    "id": "q27",
+    "question": "Trace how Mexican cartels launder drug proceeds: what trade-based laundering schemes do they use, what is the Black Market Peso Exchange, and what role do front businesses play?",
+    "ground_truth": "Mexican cartels launder US-earned drug proceeds through trade-based methods including over- and under-invoicing of bulk goods (textiles, electronics, gold), and the Black Market Peso Exchange (BMPE), a system where peso brokers buy dollar drug proceeds at a discount and use them to purchase US goods that are exported to Latin American businesses, who then pay the brokers in local currency. Front businesses such as restaurants, money exchanges, and import-export companies provide additional layering.",
+    "difficulty": "3-hop"
+  },
+  {
+    "id": "q28",
+    "question": "For the Sinaloa Cartel: who is its most famous leader, how does it launder proceeds, and what US sanctions designations have been imposed?",
+    "ground_truth": "The Sinaloa Cartel was historically led by Joaquín 'El Chapo' Guzmán, now imprisoned in the US. The cartel launders proceeds through bulk cash smuggling, the Black Market Peso Exchange, trade-based laundering involving electronics and textiles, and increasingly through cryptocurrency. OFAC has designated numerous Sinaloa Cartel members and their financial facilitators under the Foreign Narcotics Kingpin Designation Act, freezing US assets and banning transactions.",
+    "difficulty": "3-hop"
+  },
+  {
+    "id": "q29",
+    "question": "For Hamas financing post-October 2023: which FinCEN advisory addresses this, what fundraising methods are flagged, and which jurisdictions are commonly used as conduits?",
+    "ground_truth": "FinCEN Advisory FIN-2024-A001 (May 2024) on Iran-backed terrorist financing addresses Hamas funding. Flagged methods include online crowdfunding campaigns, cryptocurrency donations, abuse of charitable organizations, and informal value transfer systems. Conduit jurisdictions include Iran (the primary state sponsor), Turkey, Lebanon, Qatar, and various countries in sub-Saharan Africa used to obscure fund origin.",
+    "difficulty": "3-hop"
+  },
+  {
+    "id": "q30",
+    "question": "Trace the relationship between the OFAC SDN list, the Specially Designated Global Terrorist (SDGT) program, and Executive Order 13224.",
+    "ground_truth": "Executive Order 13224, signed by President Bush in September 2001 after the 9/11 attacks, authorizes the US to designate individuals and entities supporting terrorism as Specially Designated Global Terrorists (SDGTs). These designations are placed on OFAC's SDN List under the SDGT program code. Effects include freezing of all US-based assets and prohibition of any US person or entity from dealing with the designated party.",
+    "difficulty": "3-hop"
+  },
+  {
+    "id": "q31",
+    "question": "Trace the Iran-Hezbollah financing pipeline: how does Iran generate funds from oil sales, what intermediaries move money to Hezbollah, what FinCEN advisory addresses this network, and what OFAC programs sanction it?",
+    "ground_truth": "Iran generates revenue from sanctioned oil sales using shadow banking networks involving Iran-based exchange houses and foreign front companies in the UAE, Hong Kong, and Singapore, as identified in FinCEN's 2025 Iranian Shadow Banking FTA. Proceeds reach Hezbollah through hawala networks, currency exchanges in Lebanon, and front companies in Africa and South America. OFAC sanctions this network under the SDGT program (Executive Order 13224), the Iranian Transactions and Sanctions Regulations, and FinCEN Advisory FIN-2024-A001 on Iran-backed terrorist financing.",
+    "difficulty": "4-hop"
+  },
+  {
+    "id": "q32",
+    "question": "For Russian sanctions evasion since 2022: what export-control-evasion red flags has FinCEN identified, which countries serve as transshipment points, what US-origin goods are targeted, and what role does beneficial-ownership concealment play?",
+    "ground_truth": "FinCEN's 2023 analysis identified red flags including last-minute shipping destination changes, transactions involving newly formed companies, and unusual third-country involvement. Common transshipment points include Türkiye, the UAE, Kazakhstan, Armenia, and Georgia. Targeted US-origin goods include semiconductors, electronic components, drones, communications equipment, and machine tools with military applications. Beneficial-ownership concealment via shell companies in third countries enables Russian entities to acquire goods that would otherwise be denied, often exploiting gaps in beneficial-ownership reporting that the 2024 Corporate Transparency Act attempted to close.",
+    "difficulty": "4-hop"
+  },
+  {
+    "id": "q33",
+    "question": "For the BCCI scandal: where was BCCI headquartered, what illicit activities was it involved in, which regulators acted against it, and what was the eventual outcome?",
+    "ground_truth": "The Bank of Credit and Commerce International was headquartered in Karachi and London, with formal incorporation in Luxembourg and the Cayman Islands. It was involved in money laundering for drug cartels (notably the Medellín Cartel), arms trafficking, terrorist financing, illegal weapons sales to Iraq, and tax evasion. In July 1991 regulators in seven countries, led by the Bank of England and US authorities, shut down BCCI in a coordinated action, marking what was then the largest bank fraud case in history with losses exceeding $20 billion.",
+    "difficulty": "4-hop"
+  },
+  {
+    "id": "q34",
+    "question": "For the Danske Bank Estonia scandal: what was the suspicious transaction volume, which customer types were involved, what compliance failures enabled it, and what regulatory penalties resulted?",
+    "ground_truth": "Approximately €200 billion in suspicious transactions flowed through Danske Bank's Estonian branch between 2007 and 2015. Roughly 15,000 non-resident customers, mostly from Russia, Azerbaijan, Moldova, and Ukraine, were involved. Compliance failures included inadequate customer due diligence, failure to identify beneficial owners, suppression of internal whistleblower warnings, and reliance on outdated IT systems disconnected from the parent bank's AML systems. In 2022 Danske Bank pleaded guilty in US court and agreed to forfeit $2 billion; the Estonian branch was closed, the CEO resigned, and multiple executives faced criminal charges.",
+    "difficulty": "4-hop"
+  },
+  {
+    "id": "q35",
+    "question": "For the Panama Papers: which law firm was the source, which world leaders were named, what role did the ICIJ play, and what enforcement actions followed?",
+    "ground_truth": "The Panama Papers consisted of 11.5 million documents leaked from Panamanian law firm Mossack Fonseca in 2016. World leaders named included Iceland's Prime Minister Sigmundur Davíð Gunnlaugsson (who resigned), Pakistan's Prime Minister Nawaz Sharif (disqualified by court), Argentina's Mauricio Macri, Saudi King Salman, and associates of Russia's Vladimir Putin and China's Xi Jinping. The International Consortium of Investigative Journalists (ICIJ) coordinated the global investigation across 100+ media partners. Enforcement actions included tax recoveries exceeding $1.36 billion across multiple countries, criminal prosecutions of Mossack Fonseca's founders, and the firm's eventual closure in 2018.",
+    "difficulty": "4-hop"
+  },
+  {
+    "id": "q36",
+    "question": "Based on FinCEN's red flags for trade-based money laundering (over-invoicing, third-party payments, mismatched goods), which transactions in the PaySim data show these patterns? Identify sender/receiver IDs and amounts that exhibit TBML characteristics.",
+    "ground_truth": "An ideal answer should reference FinCEN's TBML red flags (over- and under-invoicing, multiple invoicing, false descriptions, third-party payments from high-risk jurisdictions), then identify specific PaySim transactions matching those patterns: large transfer-type transactions to merchants of suspicious size, round-dollar amounts inconsistent with stated commercial purpose, repeated transfers between the same sender-receiver pairs, and cite specific sender/receiver IDs and amounts as evidence.",
+    "difficulty": "hybrid-graph-text"
+  },
+  {
+    "id": "q37",
+    "question": "Which transactions in the PaySim data involve a sender or receiver whose name matches an entity on the OFAC SDN list? Identify the matches and which SDN sanctions program applies.",
+    "ground_truth": "An ideal answer should perform name-matching between PaySim sender/receiver IDs and the OFAC SDN list, identify any exact or fuzzy matches, report the relevant SDN program code (such as NPWMD, SDGT, SDNTK, IRAN, RUSSIA-EO14024), and describe the resulting compliance obligations (transaction blocking and SAR filing).",
+    "difficulty": "hybrid-graph-text"
+  },
+  {
+    "id": "q38",
+    "question": "Identify cases of structuring in the PaySim transaction data: clusters of transfers from a single sender to one receiver, each below the $10,000 CTR threshold but summing to over $10,000 within 24 hours. Provide example sender IDs and reference the FinCEN guidance that addresses this pattern.",
+    "ground_truth": "An ideal answer should identify PaySim sender accounts that exhibit structuring: multiple transactions to the same receiver, each just under $10,000, aggregating to over $10,000 in a 24-hour window. Specific sender IDs and the cumulative amounts should be cited. The answer should reference 31 CFR § 1010.314 and the Bank Secrecy Act provisions making structuring a federal crime, noting that financial institutions must file SARs on such activity.",
+    "difficulty": "hybrid-graph-text"
+  },
+  {
+    "id": "q39",
+    "question": "For PaySim transactions flagged as fraud (isFraud=1), are any senders or receivers connected by name or address to entities on the SDN list? If so, which SDN sanctions program applies and what compliance action is required?",
+    "ground_truth": "An ideal answer should join PaySim's fraud-flagged transactions against the SDN list by name or address, report any cross-matches identifying sender or receiver, name the SDN program (e.g., NPWMD, SDGT, RUSSIA-EO14024), and note the required actions: immediate blocking of the transaction and assets, filing of an OFAC blocking report within 10 days, and filing of a SAR with FinCEN referencing the SDN match.",
+    "difficulty": "hybrid-graph-text"
+  },
+  {
+    "id": "q40",
+    "question": "Based on FinCEN's Russian oligarch playbook (rapid asset transfers to family members, shell companies in Cyprus, sudden ownership changes around the February 24, 2022 invasion date), identify PaySim transactions matching these patterns. Cite the FinCEN advisory and specific transaction characteristics.",
+    "ground_truth": "An ideal answer should reference FinCEN's 2022 Russian Oligarchs Financial Trend Analysis and Alerts FIN-2022-Alert001 and FIN-2022-Alert002, then identify PaySim transactions exhibiting matching patterns: large transfers from older accounts to newly-created accounts, sudden bursts of activity, large cross-account transfers immediately followed by withdrawals, and chained transfers through intermediate accounts. Cite specific sender/receiver IDs, amounts, and the rationale for matching each red flag.",
+    "difficulty": "hybrid-graph-text"
+  }
+]

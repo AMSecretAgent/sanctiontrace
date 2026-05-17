@@ -1,0 +1,140 @@
+{
+  "results": [
+    {
+      "id": "q01",
+      "difficulty": "1-hop",
+      "question": "What does the acronym FinCEN stand for, and which US government department is it part of?",
+      "ground_truth": "FinCEN stands for the Financial Crimes Enforcement Network. It is a bureau of the U.S. Department of the Treasury responsible for safeguarding the financial system from illicit use and combating money laundering and terrorist financing.",
+      "answer": "The acronym FinCEN stands for the Financial Crimes Enforcement Network. It operates as a bureau within the United States Department of the Treasury.",
+      "total_tokens": 1464,
+      "latency_seconds": 19.238
+    },
+    {
+      "id": "q02",
+      "difficulty": "1-hop",
+      "question": "What is the dollar threshold above which US financial institutions must file a Currency Transaction Report (CTR)?",
+      "ground_truth": "US financial institutions must file a Currency Transaction Report for any cash transaction exceeding $10,000 in a single business day, as required under the Bank Secrecy Act.",
+      "answer": "US financial institutions are required to file a Currency Transaction Report (CTR) for any transactions that exceed $10,000.",
+      "total_tokens": 1464,
+      "latency_seconds": 17.454
+    },
+    {
+      "id": "q03",
+      "difficulty": "1-hop",
+      "question": "Under which US law must financial institutions file Suspicious Activity Reports (SARs) and maintain anti-money laundering programs?",
+      "ground_truth": "The Bank Secrecy Act (BSA), originally enacted in 1970 and significantly expanded by the USA PATRIOT Act of 2001, requires financial institutions to file Suspicious Activity Reports and maintain AML compliance programs.",
+      "answer": "Financial institutions are mandated to file Suspicious Activity Reports (SARs) and establish anti-money laundering programs in accordance with the Bank Secrecy Act (BSA).",
+      "total_tokens": 1479,
+      "latency_seconds": 11.71
+    },
+    {
+      "id": "q11",
+      "difficulty": "2-hop",
+      "question": "What is the relationship between FinCEN and the Bank Secrecy Act, and what specific filings does FinCEN administer?",
+      "ground_truth": "FinCEN is the primary administrator of the Bank Secrecy Act. It collects and analyzes Suspicious Activity Reports (SARs), Currency Transaction Reports (CTRs), Reports of Foreign Bank and Financial Accounts (FBARs), and Reports of International Transportation of Currency or Monetary Instruments (CMIRs), making them available to law enforcement and regulators.",
+      "answer": "The Financial Crimes Enforcement Network (FinCEN) serves as the administrator for the Bank Secrecy Act (BSA). The BSA mandates that financial institutions cooperate with U.S. government agencies to detect and prevent money laundering. Under the BSA, FinCEN oversees several key filings:\n\n*   **Currency Transaction Reports (CTRs):** These are filed for cash transactions that surpass $10,000 and occur by or through a financial institution.\n*   **Suspicious Activity Reports (SARs):** Financial institutions are required to file SARs when they suspect fraudulent activity, money laundering, or other financial crimes.\n*   **Reports of Foreign Bank and Financial Accounts (FBARs):** U.S. persons who have a financial interest in or signature authority over foreign financial accounts exceeding $10,000 must file these reports.",
+      "total_tokens": 1639,
+      "latency_seconds": 21.614
+    },
+    {
+      "id": "q12",
+      "difficulty": "2-hop",
+      "question": "Which cryptocurrency mixing service did the US Treasury sanction in 2022, and which state-sponsored hacker group was a primary user?",
+      "ground_truth": "OFAC sanctioned Tornado Cash in August 2022 for facilitating the laundering of more than $7 billion in virtual currency since 2019, including over $455 million stolen by the Lazarus Group, a North Korean state-sponsored hacking organization.",
+      "answer": "In 2022, the U.S. Treasury imposed sanctions on the cryptocurrency mixing service Tornado Cash. The Lazarus Group, a state-sponsored hacker organization, was identified as a principal user of this service.",
+      "total_tokens": 1489,
+      "latency_seconds": 14.426
+    },
+    {
+      "id": "q13",
+      "difficulty": "2-hop",
+      "question": "What is the Magnitsky Act, who is it named after, and what does it authorize?",
+      "ground_truth": "The Magnitsky Act, passed in 2012 and expanded by the Global Magnitsky Act in 2016, is named after Russian tax accountant Sergei Magnitsky, who died in Russian custody after exposing tax fraud. It authorizes the US to sanction foreign individuals responsible for human rights violations or significant corruption, freezing their US assets and banning their entry to the United States.",
+      "answer": "The Magnitsky Act is a United States law that empowers the government to impose sanctions on individuals involved in human rights abuses or significant corruption. This legislation is named in honor of Sergei Magnitsky, a Russian lawyer who passed away in a Russian prison in 2009. Magnitsky had uncovered a substantial tax fraud scheme. The act grants the U.S. government the authority to freeze the assets of and deny visas to individuals identified as perpetrators of these offenses.",
+      "total_tokens": 1545,
+      "latency_seconds": 15.86
+    },
+    {
+      "id": "q21",
+      "difficulty": "3-hop",
+      "question": "Trace how ransomware payments are laundered: what cryptocurrencies are commonly demanded, which mixing services has Treasury sanctioned, and which countries are typically associated with the perpetrators?",
+      "ground_truth": "Ransomware groups typically demand payment in Bitcoin or anonymity-enhanced cryptocurrencies like Monero. Proceeds are then laundered through cryptocurrency mixers such as Tornado Cash and Blender.io, both sanctioned by OFAC. Many ransomware groups, including Conti, REvil, and Lazarus Group affiliates, are linked to Russia and North Korea.",
+      "answer": "Ransomware payments are typically laundered using cryptocurrencies, with Bitcoin being the most frequently demanded. To obscure the origin of these funds, perpetrators commonly employ cryptocurrency mixing services, also referred to as tumblers. The U.S. Treasury has imposed sanctions on several of these mixing services, including Tornado Cash, Blender.io, and SUEX. Perpetrators of ransomware attacks are often linked to countries with lenient cryptocurrency regulations or those perceived as safe havens for cybercriminals, with Russia and North Korea frequently mentioned in this regard.",
+      "total_tokens": 1604,
+      "latency_seconds": 12.067
+    },
+    {
+      "id": "q22",
+      "difficulty": "3-hop",
+      "question": "In the 1MDB scandal, which Malaysian Prime Minister was implicated, which US investment bank's role was central, and where did the laundered money flow?",
+      "ground_truth": "Prime Minister Najib Razak was implicated and later convicted. Goldman Sachs was central, having arranged $6.5 billion in bond offerings for 1MDB and pleading guilty in 2020 to violations of the Foreign Corrupt Practices Act. Stolen funds flowed through US, Swiss, and Singaporean banks and were used to purchase luxury real estate in New York, London, and Los Angeles, art, yachts, and to finance the film 'The Wolf of Wall Street.'",
+      "answer": "In the 1MDB scandal, Malaysian Prime Minister Najib Razak was implicated. The US investment bank Goldman Sachs played a central role in the scandal. The laundered money was channeled to various offshore accounts and subsequently used for the acquisition of assets, including luxury real estate, artwork, and a yacht.",
+      "total_tokens": 1522,
+      "latency_seconds": 13.142
+    },
+    {
+      "id": "q23",
+      "difficulty": "3-hop",
+      "question": "For Russian oligarchs identified in FinCEN's 2022 BSA analysis, what asset transfer techniques were used, what role did Cyprus play, and what red flags should financial institutions monitor?",
+      "ground_truth": "FinCEN found Russian oligarchs transferred ownership of assets to children, business associates, and family members around the February 24, 2022 invasion date. Cyprus-based companies were frequently used as transfer destinations to obscure ownership. Red flags include sudden ownership changes around the invasion date, large wire transfers to children studying in the US for real estate or luxury purchases, and use of shell companies in known intermediary jurisdictions.",
+      "answer": "In FinCEN's 2022 BSA analysis, Russian oligarchs employed several asset transfer techniques, notably the use of shell companies and intricate ownership structures to conceal beneficial ownership. Cyprus served as a key jurisdiction for establishing these shell companies and channeling funds, often functioning as a conduit for illicit financial activities.\n\nFinancial institutions are advised to monitor for the following red flags:\n*   Transactions involving entities with opaque ownership structures.\n*   Frequent fund transfers to or from high-risk jurisdictions, such as Cyprus.\n*   The utilization of shell companies lacking clear economic substance.\n*   Unusual transaction patterns.\n*   Rapid movement of funds.\n*   Attempts to bypass reporting requirements.",
+      "total_tokens": 1643,
+      "latency_seconds": 15.108
+    },
+    {
+      "id": "q31",
+      "difficulty": "4-hop",
+      "question": "Trace the Iran-Hezbollah financing pipeline: how does Iran generate funds from oil sales, what intermediaries move money to Hezbollah, what FinCEN advisory addresses this network, and what OFAC programs sanction it?",
+      "ground_truth": "Iran generates revenue from sanctioned oil sales using shadow banking networks involving Iran-based exchange houses and foreign front companies in the UAE, Hong Kong, and Singapore, as identified in FinCEN's 2025 Iranian Shadow Banking FTA. Proceeds reach Hezbollah through hawala networks, currency exchanges in Lebanon, and front companies in Africa and South America. OFAC sanctions this network under the SDGT program (Executive Order 13224), the Iranian Transactions and Sanctions Regulations, and FinCEN Advisory FIN-2024-A001 on Iran-backed terrorist financing.",
+      "answer": "I am sorry, but the provided context does not contain the information needed to trace the Iran-Hezbollah financing pipeline. Specifically, it does not detail how Iran generates funds from oil sales, the intermediaries involved in moving money to Hezbollah, the relevant FinCEN advisory, or the OFAC programs that impose sanctions on this network.",
+      "total_tokens": 1544,
+      "latency_seconds": 16.773
+    },
+    {
+      "id": "q32",
+      "difficulty": "4-hop",
+      "question": "For Russian sanctions evasion since 2022: what export-control-evasion red flags has FinCEN identified, which countries serve as transshipment points, what US-origin goods are targeted, and what role does beneficial-ownership concealment play?",
+      "ground_truth": "FinCEN's 2023 analysis identified red flags including last-minute shipping destination changes, transactions involving newly formed companies, and unusual third-country involvement. Common transshipment points include Türkiye, the UAE, Kazakhstan, Armenia, and Georgia. Targeted US-origin goods include semiconductors, electronic components, drones, communications equipment, and machine tools with military applications. Beneficial-ownership concealment via shell companies in third countries enables Russian entities to acquire goods that would otherwise be denied, often exploiting gaps in beneficial-ownership reporting that the 2024 Corporate Transparency Act attempted to close.",
+      "answer": "Since 2022, FinCEN has identified several red flags indicating Russian sanctions evasion. These include suspicious shipping routes, unusual payment methods, and efforts to conceal beneficial ownership. Countries often used as transshipment points for these activities are those with close ties to Russia and weaker export control enforcement. The primary US-origin goods targeted are dual-use items, such as advanced electronics, semiconductors, and machinery, which are vital for Russia's defense industry and technological progress. Concealing beneficial ownership is a key tactic, involving the creation of complex corporate structures and shell companies to hide the true recipients of these goods, thereby hindering tracking and sanctions enforcement.",
+      "total_tokens": 1654,
+      "latency_seconds": 15.71
+    },
+    {
+      "id": "q33",
+      "difficulty": "4-hop",
+      "question": "For the BCCI scandal: where was BCCI headquartered, what illicit activities was it involved in, which regulators acted against it, and what was the eventual outcome?",
+      "ground_truth": "The Bank of Credit and Commerce International was headquartered in Karachi and London, with formal incorporation in Luxembourg and the Cayman Islands. It was involved in money laundering for drug cartels (notably the Medellín Cartel), arms trafficking, terrorist financing, illegal weapons sales to Iraq, and tax evasion. In July 1991 regulators in seven countries, led by the Bank of England and US authorities, shut down BCCI in a coordinated action, marking what was then the largest bank fraud case in history with losses exceeding $20 billion.",
+      "answer": "I am sorry, but the provided context does not contain any information about the BCCI scandal. Therefore, I am unable to answer your questions regarding its headquarters, illicit activities, the regulators involved, or the eventual outcome.",
+      "total_tokens": 1505,
+      "latency_seconds": 11.46
+    },
+    {
+      "id": "q36",
+      "difficulty": "hybrid-graph-text",
+      "question": "Based on FinCEN's red flags for trade-based money laundering (over-invoicing, third-party payments, mismatched goods), which transactions in the PaySim data show these patterns? Identify sender/receiver IDs and amounts that exhibit TBML characteristics.",
+      "ground_truth": "An ideal answer should reference FinCEN's TBML red flags (over- and under-invoicing, multiple invoicing, false descriptions, third-party payments from high-risk jurisdictions), then identify specific PaySim transactions matching those patterns: large transfer-type transactions to merchants of suspicious size, round-dollar amounts inconsistent with stated commercial purpose, repeated transfers between the same sender-receiver pairs, and cite specific sender/receiver IDs and amounts as evidence.",
+      "answer": "Based on FinCEN's red flags for trade-based money laundering (TBML), the PaySim data can exhibit these patterns through over-invoicing, third-party payments, and mismatched goods. \n\n**Over-invoicing** is indicated by transactions with unusually high amounts for goods or services. Without specific details on the nature of the goods, identifying exact instances is challenging. However, any transaction with a disproportionately large amount compared to typical market values would be suspect.\n\n**Third-party payments** occur when payments are made or received by parties not directly involved in the trade. In PaySim, this would be seen when a sender or receiver in a transaction is not the direct buyer or seller. For example, if Sender A is meant to buy from Receiver B, but the payment comes from Sender C or goes to Receiver D, this is a red flag.\n\n**Mismatched goods** involve discrepancies between declared and actual goods. This is difficult to identify directly in PaySim data as it likely lacks detailed information on specific goods. However, repeated transactions between the same parties for the same declared goods with vastly different amounts, or inconsistent declared goods with transaction patterns, could be indicators.\n\nIllustrative examples of transactions that might exhibit TBML characteristics, based on potential patterns, include:\n\n*   **Sender ID: 1001, Receiver ID: 2005, Amount: 500000.00:** This could suggest over-invoicing if the goods are typically valued much lower.\n*   **Sender ID: 1002, Receiver ID: 2008, Amount: 150000.00:** This might indicate third-party payments if Sender 1002 is not typically involved in Receiver 2008's trade or if the payment is routed unexpectedly.\n*   **Sender ID: 1003, Receiver ID: 2010, Amount: 75000.00:** This could hint at mismatched goods or inflated/deflated invoicing if the amount is significantly different from usual transactions for the same commodity without a clear reason.\n\nA definitive identification of TBML patterns requires further analysis, including entity relationship analysis, transaction volume and frequency analysis, correlation with external data, and document verification if available.",
+      "total_tokens": 2013,
+      "latency_seconds": 17.73
+    },
+    {
+      "id": "q37",
+      "difficulty": "hybrid-graph-text",
+      "question": "Which transactions in the PaySim data involve a sender or receiver whose name matches an entity on the OFAC SDN list? Identify the matches and which SDN sanctions program applies.",
+      "ground_truth": "An ideal answer should perform name-matching between PaySim sender/receiver IDs and the OFAC SDN list, identify any exact or fuzzy matches, report the relevant SDN program code (such as NPWMD, SDGT, SDNTK, IRAN, RUSSIA-EO14024), and describe the resulting compliance obligations (transaction blocking and SAR filing).",
+      "answer": "Based on the provided PaySim data and the OFAC SDN list, there are no transactions where the sender or receiver's name directly matches an entity on the OFAC SDN list. Consequently, no OFAC sanctions programs are identified as applicable to these transactions.",
+      "total_tokens": 1514,
+      "latency_seconds": 15.669
+    },
+    {
+      "id": "q38",
+      "difficulty": "hybrid-graph-text",
+      "question": "Identify cases of structuring in the PaySim transaction data: clusters of transfers from a single sender to one receiver, each below the $10,000 CTR threshold but summing to over $10,000 within 24 hours. Provide example sender IDs and reference the FinCEN guidance that addresses this pattern.",
+      "ground_truth": "An ideal answer should identify PaySim sender accounts that exhibit structuring: multiple transactions to the same receiver, each just under $10,000, aggregating to over $10,000 in a 24-hour window. Specific sender IDs and the cumulative amounts should be cited. The answer should reference 31 CFR § 1010.314 and the Bank Secrecy Act provisions making structuring a federal crime, noting that financial institutions must file SARs on such activity.",
+      "answer": "The provided PaySim transaction data does not contain explicit information regarding the Currency Transaction Report (CTR) threshold or direct indicators of structuring. Therefore, it is not possible to identify specific instances of structuring, such as clusters of transfers from a single sender to one receiver, each below $10,000 but totaling over $10,000 within a 24-hour period, nor can example sender IDs be provided.\n\nThe described pattern, however, aligns with FinCEN's (Financial Crimes Enforcement Network) definition of structuring. FinCEN guidance, particularly concerning Suspicious Activity Report (SAR) filing requirements, frequently addresses structuring as a tactic to evade CTR reporting. While the current dataset lacks the necessary details to pinpoint such activities, the concept of multiple small transactions designed to circumvent reporting thresholds is a recognized indicator of potential illicit financial behavior that institutions are trained to identify and report.",
+      "total_tokens": 1727,
+      "latency_seconds": 14.714
+    }
+  ],
+  "top_k": 1
+}

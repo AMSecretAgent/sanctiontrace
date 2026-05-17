@@ -1,0 +1,759 @@
+{
+  "by_question": {
+    "q01": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies both the full name of FinCEN and its parent department.",
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies the full name of FinCEN and its parent department.",
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies both the full name of FinCEN and its parent department.",
+        "difficulty": "1-hop"
+      }
+    },
+    "q02": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies the $10,000 threshold for CTR filings.",
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies the $10,000 threshold for CTR filing.",
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly states the dollar threshold for filing a CTR.",
+        "difficulty": "1-hop"
+      }
+    },
+    "q03": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies the Bank Secrecy Act (BSA) as the relevant US law.",
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states that the specific US law is not explicitly named in the ground truth.",
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies the Bank Secrecy Act (BSA) as the relevant US law.",
+        "difficulty": "1-hop"
+      }
+    },
+    "q04": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies OFAC and its primary sanctions list.",
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies OFAC's full name and the primary sanctions list it maintains.",
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies OFAC and its primary sanctions list, matching the ground truth.",
+        "difficulty": "1-hop"
+      }
+    },
+    "q05": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately defines PEPs and explains the heightened risk and due diligence requirements associated with them.",
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer accurately defines a PEP and explains the associated risks and regulatory considerations.",
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies PEPs and explains the rationale behind enhanced due diligence.",
+        "difficulty": "1-hop"
+      }
+    },
+    "q06": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately describes hawala as an informal, trust-based value transfer system operating outside formal financial institutions, and mentions its use for both legitimate and illicit purposes.",
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer accurately describes hawala as an informal value transfer system that operates outside formal banking.",
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately describes hawala as an informal value transfer system operating outside traditional banking, relying on trust and intermediaries.",
+        "difficulty": "1-hop"
+      }
+    },
+    "q07": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer correctly explains structuring and its purpose of avoiding reporting requirements by breaking down large transactions.",
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer accurately describes structuring as breaking down large transactions to avoid reporting requirements and mentions its connection to money laundering.",
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately describes structuring, including its purpose and method of operation, and its relationship to reporting thresholds.",
+        "difficulty": "1-hop"
+      }
+    },
+    "q08": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer correctly defines a shell corporation and explains its concerns for financial crime compliance, aligning with the ground truth.",
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer accurately describes shell corporations and their concerns for financial crime compliance, aligning with the ground truth.",
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately defines a shell corporation and its concerns for financial crime compliance.",
+        "difficulty": "1-hop"
+      }
+    },
+    "q09": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies Sam Bankman-Fried as the founder of FTX and Alameda Research and correctly states his conviction for fraud and conspiracy charges related to the collapse of FTX.",
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states that the information is not present in the ground truth.",
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies Sam Bankman-Fried as the founder of FTX and states he was convicted of fraud and conspiracy charges, which aligns with the ground truth.",
+        "difficulty": "1-hop"
+      }
+    },
+    "q10": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately captures the key facts of the Panama Papers leak and its significance.",
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer accurately captures the key facts of the Panama Papers leak from the ground truth.",
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately reflects the key details of the Panama Papers leak from the ground truth.",
+        "difficulty": "1-hop"
+      }
+    },
+    "q11": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies FinCEN as the administrator of the BSA and lists the key filings administered by FinCEN.",
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly lists \"Designation of Exempt Person (DOEP)\" and \"Registered Money Service Business (RMSB)\" as filings administered by FinCEN.",
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately describes FinCEN's role as administrator of the BSA and lists the correct filings it administers.",
+        "difficulty": "2-hop"
+      }
+    },
+    "q12": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies Tornado Cash as the sanctioned cryptocurrency mixing service and the Lazarus Group as a primary user.",
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies Tornado Cash and the Lazarus Group as mentioned in the ground truth.",
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies Tornado Cash and the Lazarus Group as mentioned in the ground truth.",
+        "difficulty": "2-hop"
+      }
+    },
+    "q13": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies the Magnitsky Act, its namesake, and the sanctions it authorizes, aligning with the ground truth.",
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies the act's namesake, its purpose, and the sanctions it authorizes, aligning with the ground truth.",
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately captures all the key facts from the ground truth.",
+        "difficulty": "2-hop"
+      }
+    },
+    "q14": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately defines the FATF and details the consequences of being on its grey list, aligning with the ground truth.",
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer fails to list the consequences of being on the grey list, which were present in the ground truth.",
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately captures all key facts from the ground truth, including the definition of FATF and the consequences of being on the grey list.",
+        "difficulty": "2-hop"
+      }
+    },
+    "q15": {
+      "p1_llm_only": {
+        "passed": false,
+        "reason": "The predicted answer states it cannot answer without more information, failing to extract the key facts from the provided ground truth.",
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer makes claims about specific methods used by Iran's shadow banking network in the UAE that are not present in the provided ground truth.",
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The answer correctly identifies the UAE as a key hub for Iran's shadow banking network to evade sanctions.",
+        "difficulty": "2-hop"
+      }
+    },
+    "q16": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies Wirecard as a German payment processor, its headquarters near Munich, and the primary cause of its collapse as accounting fraud.",
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states that the ground truth does not contain the requested information.",
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies Wirecard as a German payment processor and attributes its collapse to accounting fraud, aligning with the ground truth.",
+        "difficulty": "2-hop"
+      }
+    },
+    "q17": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately captures the connection between Russia and the Danske Bank scandal through the Estonian branch as a conduit for illicit funds originating from Russian sources.",
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer accurately reflects the connection between Estonia, Russia, and Danske Bank's money laundering scandal, including the approximate amount and the nature of the transactions.",
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately reflects that the Estonian branch of Danske Bank was used as a conduit for Russian-linked illicit funds.",
+        "difficulty": "2-hop"
+      }
+    },
+    "q18": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately defines TBML and lists several common red flags identified by FinCEN.",
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states that the ground truth does not contain the requested information.",
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately defines TBML and lists several red flags mentioned in the ground truth, along with additional relevant ones.",
+        "difficulty": "2-hop"
+      }
+    },
+    "q19": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies the 1MDB scandal and the country's sovereign wealth fund involved.",
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer claims the context is missing information, but the ground truth directly answers the question.",
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies the 1MDB scandal and its connection to Malaysia's state investment fund.",
+        "difficulty": "2-hop"
+      }
+    },
+    "q20": {
+      "p1_llm_only": {
+        "passed": false,
+        "reason": "The predicted answer is too general and does not specifically list the red flags identified by FinCEN in their advisories for Russian sanctions evasion.",
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies several key red flags mentioned in the ground truth, including the involvement of Russian elites, shell companies, and the use of corporate vehicles.",
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately reflects the key red flags identified by FinCEN for Russian sanctions evasion.",
+        "difficulty": "2-hop"
+      }
+    },
+    "q21": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately details the methods of ransomware laundering, common cryptocurrencies, sanctioned mixing services, and associated countries, aligning with the ground truth.",
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer fails to identify sanctioned mixing services and associated countries as requested in the question.",
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies Bitcoin and Monero (implied by \"anonymity-enhanced cryptocurrencies\"), sanctions on Tornado Cash and Blender.io, and links to Russia and North Korea.",
+        "difficulty": "3-hop"
+      }
+    },
+    "q22": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies Najib Razak and Goldman Sachs, and lists the key jurisdictions where laundered money flowed, aligning with the ground truth.",
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states that the context does not contain the information needed to answer the question.",
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies the implicated Prime Minister, the central US investment bank, and the general flow and use of laundered money.",
+        "difficulty": "3-hop"
+      }
+    },
+    "q23": {
+      "p1_llm_only": {
+        "passed": false,
+        "reason": "The answer avoids directly answering the question by stating it cannot access the referenced FinCEN document and provides general information instead of specific details from the ground truth.",
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer accurately details the asset transfer techniques, Cyprus's role, and relevant red flags based on the ground truth.",
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies asset transfer techniques, the role of Cyprus, and relevant red flags, aligning with the ground truth.",
+        "difficulty": "3-hop"
+      }
+    },
+    "q24": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies ISIS's revenue streams, mentions the existence of FinCEN advisories, and lists relevant jurisdictions for fund movement, aligning with the ground truth.",
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer includes information not present in the ground truth, such as specific advisory codes and numerous jurisdictions.",
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "passed": false,
+        "reason": "The predicted answer fails to mention the specific FinCEN advisory related to ISIS and incorrectly states the advisories are not exclusively focused on ISIS.",
+        "difficulty": "3-hop"
+      }
+    },
+    "q25": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately and comprehensively covers all key facts from the ground truth regarding Alameda's relationship to FTX, the financial misconduct, and SBF's charges.",
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states that the context does not detail the specific financial misconduct or Alameda's precise relationship to FTX.",
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately summarizes the relationship between Alameda Research and FTX, the financial misconduct involving customer funds, and the charges faced by Sam Bankman-Fried.",
+        "difficulty": "3-hop"
+      }
+    },
+    "q26": {
+      "p1_llm_only": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states that title companies report beneficial ownership information using FinCEN's Currency Transaction Report (CTR) â€“ Form 8300, and does not accurately list the specific cities covered by current GTOs.",
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states that the ground truth does not specify the covered cities or reporting requirements, when both are explicitly provided.",
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies the purpose of GTOs, lists several covered cities, and accurately describes the type of beneficial ownership information required.",
+        "difficulty": "3-hop"
+      }
+    },
+    "q27": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately explains trade-based laundering, the BMPE, and the role of front businesses, aligning with the ground truth.",
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer fails to explain the Black Market Peso Exchange and the role of front businesses, which are key components of the question.",
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately describes trade-based laundering, the Black Market Peso Exchange, and the role of front businesses used by Mexican cartels.",
+        "difficulty": "3-hop"
+      }
+    },
+    "q28": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies El Chapo as the most famous leader and lists several key methods of money laundering used by the cartel, aligning with the ground truth.",
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer omits key information about how the cartel launders money and the specific US sanctions designations.",
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies El Chapo as a famous leader and lists several money laundering methods and sanction types, aligning with the ground truth.",
+        "difficulty": "3-hop"
+      }
+    },
+    "q29": {
+      "p1_llm_only": {
+        "passed": false,
+        "reason": "The predicted answer claims there is no specific FinCEN advisory, contradicting the ground truth which names FIN-2024-A001.",
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly identifies the FinCEN advisory and omits key details about conduit jurisdictions.",
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "passed": false,
+        "reason": "The predicted answer fails to provide specific details about the FinCEN advisory, fundraising methods, and jurisdictions that are present in the ground truth.",
+        "difficulty": "3-hop"
+      }
+    },
+    "q30": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately explains the hierarchical and operational relationship between Executive Order 13224, the SDGT program, and the OFAC SDN list.",
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer correctly outlines the relationship between the Executive Order, the SDGT program, and the SDN list.",
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately describes the relationship between Executive Order 13224, the SDGT program, and the SDN list.",
+        "difficulty": "3-hop"
+      }
+    },
+    "q31": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately describes Iran's fund generation, Hezbollah's intermediaries, relevant FinCEN advisories, and OFAC sanction programs.",
+        "difficulty": "4-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The answer provides a detailed explanation but fails to accurately name the specific OFAC programs and FinCEN advisory mentioned in the ground truth.",
+        "difficulty": "4-hop"
+      },
+      "p3_graphrag": {
+        "passed": false,
+        "reason": "The predicted answer is too vague and does not include the specific FinCEN advisory or OFAC programs mentioned in the ground truth.",
+        "difficulty": "4-hop"
+      }
+    },
+    "q32": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately captures all key facts from the ground truth regarding red flags, transshipment points, targeted goods, and the role of beneficial ownership.",
+        "difficulty": "4-hop"
+      },
+      "p2_basic_rag": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies many of the red flags, transshipment points, targeted goods, and the role of beneficial ownership concealment, though it omits some specifics from the ground truth.",
+        "difficulty": "4-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately captures most key facts about red flags, targeted goods, and the role of beneficial ownership concealment, though it is less specific on transshipment countries.",
+        "difficulty": "4-hop"
+      }
+    },
+    "q33": {
+      "p1_llm_only": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states BCCI's headquarters as Luxembourg and Abu Dhabi, contradicting the ground truth.",
+        "difficulty": "4-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states that the ground truth does not contain the requested information.",
+        "difficulty": "4-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies the headquarters, illicit activities, regulators, and outcome of the BCCI scandal, aligning with the ground truth.",
+        "difficulty": "4-hop"
+      }
+    },
+    "q34": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately captures all key facts from the ground truth, including transaction volume, customer types, compliance failures, and regulatory penalties.",
+        "difficulty": "4-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer provides an incorrect transaction volume and date range, and it omits key customer types and compliance failures mentioned in the ground truth.",
+        "difficulty": "4-hop"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately captures the suspicious transaction volume, customer types, compliance failures, and regulatory penalties mentioned in the ground truth.",
+        "difficulty": "4-hop"
+      }
+    },
+    "q35": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer accurately identifies the law firm, several world leaders, the role of the ICIJ, and the types of enforcement actions that followed, aligning with the ground truth.",
+        "difficulty": "4-hop"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer fails to identify the law firm and world leaders, and incorrectly states the ICIJ published the information.",
+        "difficulty": "4-hop"
+      },
+      "p3_graphrag": {
+        "passed": false,
+        "reason": "The predicted answer fails to name the world leaders mentioned in the ground truth, which was a key part of the question.",
+        "difficulty": "4-hop"
+      }
+    },
+    "q36": {
+      "p1_llm_only": {
+        "passed": false,
+        "reason": "The answer states it cannot answer the question due to lack of data, when the prompt implies the data is provided.",
+        "difficulty": "hybrid-graph-text"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states that the PaySim data is not present in the context, when the prompt implies its existence for the purpose of answering the question.",
+        "difficulty": "hybrid-graph-text"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer correctly identifies FinCEN's red flags and provides specific examples from the PaySim data that align with these flags.",
+        "difficulty": "hybrid-graph-text"
+      }
+    },
+    "q37": {
+      "p1_llm_only": {
+        "passed": false,
+        "reason": "The predicted answer explicitly states it cannot answer the question due to lack of data access.",
+        "difficulty": "hybrid-graph-text"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer correctly states it cannot answer due to missing information, but the question implies the PaySim data and OFAC SDN list *were* provided.",
+        "difficulty": "hybrid-graph-text"
+      },
+      "p3_graphrag": {
+        "passed": false,
+        "reason": "The predicted answer does not identify specific transactions or SDN programs as requested by the question.",
+        "difficulty": "hybrid-graph-text"
+      }
+    },
+    "q38": {
+      "p1_llm_only": {
+        "passed": true,
+        "reason": "The predicted answer correctly defines structuring, outlines the methodology for identification, provides a hypothetical example, and accurately references the relevant FinCEN guidance regarding SAR requirements for such activity.",
+        "difficulty": "hybrid-graph-text"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer correctly identifies that it cannot provide specific transaction data but fails to identify the relevant FinCEN guidance requested in the question.",
+        "difficulty": "hybrid-graph-text"
+      },
+      "p3_graphrag": {
+        "passed": false,
+        "reason": "The predicted answer does not identify specific cases of structuring from the PaySim data as requested, nor does it reference specific FinCEN guidance.",
+        "difficulty": "hybrid-graph-text"
+      }
+    },
+    "q39": {
+      "p1_llm_only": {
+        "passed": false,
+        "reason": "The predicted answer states it cannot answer due to lack of information, but the question implies a hypothetical scenario or analysis of provided data, not a request for real-time data analysis.",
+        "difficulty": "hybrid-graph-text"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer states it cannot answer due to lack of context, but the ground truth indicates that an ideal answer *should* join PaySim's fraud-flagged transactions against the SDN list. This implies the context is assumed to exist for the question to be answerable, and the predicted answer should have attempted to answer based on that premise, not claim inability to do so.",
+        "difficulty": "hybrid-graph-text"
+      },
+      "p3_graphrag": {
+        "passed": true,
+        "reason": "The predicted answer accurately describes the process of checking for SDN list connections, identifies potential sanctions programs, and details the necessary compliance actions, aligning with the ground truth.",
+        "difficulty": "hybrid-graph-text"
+      }
+    },
+    "q40": {
+      "p1_llm_only": {
+        "passed": false,
+        "reason": "The answer correctly identifies FinCEN's concerns but explicitly states it cannot answer the core question due to lack of data access.",
+        "difficulty": "hybrid-graph-text"
+      },
+      "p2_basic_rag": {
+        "passed": false,
+        "reason": "The predicted answer incorrectly states that the context does not contain information about PaySim transactions.",
+        "difficulty": "hybrid-graph-text"
+      }
+    }
+  },
+  "summary": {
+    "p1_llm_only": {
+      "total": 40,
+      "passed": 30,
+      "by_difficulty": {
+        "1-hop": {
+          "total": 10,
+          "passed": 10
+        },
+        "2-hop": {
+          "total": 10,
+          "passed": 8
+        },
+        "3-hop": {
+          "total": 10,
+          "passed": 7
+        },
+        "4-hop": {
+          "total": 5,
+          "passed": 4
+        },
+        "hybrid-graph-text": {
+          "total": 5,
+          "passed": 1
+        }
+      }
+    },
+    "p2_basic_rag": {
+      "total": 40,
+      "passed": 15,
+      "by_difficulty": {
+        "1-hop": {
+          "total": 10,
+          "passed": 8
+        },
+        "2-hop": {
+          "total": 10,
+          "passed": 4
+        },
+        "3-hop": {
+          "total": 10,
+          "passed": 2
+        },
+        "4-hop": {
+          "total": 5,
+          "passed": 1
+        },
+        "hybrid-graph-text": {
+          "total": 5,
+          "passed": 0
+        }
+      }
+    },
+    "p3_graphrag": {
+      "total": 39,
+      "passed": 33,
+      "by_difficulty": {
+        "1-hop": {
+          "total": 10,
+          "passed": 10
+        },
+        "2-hop": {
+          "total": 10,
+          "passed": 10
+        },
+        "3-hop": {
+          "total": 10,
+          "passed": 8
+        },
+        "4-hop": {
+          "total": 5,
+          "passed": 3
+        },
+        "hybrid-graph-text": {
+          "total": 4,
+          "passed": 2
+        }
+      }
+    }
+  }
+}

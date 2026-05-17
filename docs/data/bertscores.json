@@ -1,0 +1,595 @@
+{
+  "by_question": {
+    "q01": {
+      "p1_llm_only": {
+        "f1": 0.465,
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.6467,
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.6696,
+        "difficulty": "1-hop"
+      }
+    },
+    "q02": {
+      "p1_llm_only": {
+        "f1": 0.4945,
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.4518,
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.6359,
+        "difficulty": "1-hop"
+      }
+    },
+    "q03": {
+      "p1_llm_only": {
+        "f1": 0.5646,
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.3776,
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.5199,
+        "difficulty": "1-hop"
+      }
+    },
+    "q04": {
+      "p1_llm_only": {
+        "f1": 0.5492,
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.7505,
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.6292,
+        "difficulty": "1-hop"
+      }
+    },
+    "q05": {
+      "p1_llm_only": {
+        "f1": 0.1656,
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.2207,
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.3955,
+        "difficulty": "1-hop"
+      }
+    },
+    "q06": {
+      "p1_llm_only": {
+        "f1": -0.0218,
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.1907,
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.2581,
+        "difficulty": "1-hop"
+      }
+    },
+    "q07": {
+      "p1_llm_only": {
+        "f1": 0.032,
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.3259,
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.3348,
+        "difficulty": "1-hop"
+      }
+    },
+    "q08": {
+      "p1_llm_only": {
+        "f1": 0.09,
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.3424,
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.4951,
+        "difficulty": "1-hop"
+      }
+    },
+    "q09": {
+      "p1_llm_only": {
+        "f1": 0.1386,
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.0803,
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.5864,
+        "difficulty": "1-hop"
+      }
+    },
+    "q10": {
+      "p1_llm_only": {
+        "f1": 0.2034,
+        "difficulty": "1-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.3891,
+        "difficulty": "1-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.6875,
+        "difficulty": "1-hop"
+      }
+    },
+    "q11": {
+      "p1_llm_only": {
+        "f1": 0.0202,
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.185,
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.208,
+        "difficulty": "2-hop"
+      }
+    },
+    "q12": {
+      "p1_llm_only": {
+        "f1": 0.1974,
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.327,
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.337,
+        "difficulty": "2-hop"
+      }
+    },
+    "q13": {
+      "p1_llm_only": {
+        "f1": 0.2894,
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.4062,
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.5807,
+        "difficulty": "2-hop"
+      }
+    },
+    "q14": {
+      "p1_llm_only": {
+        "f1": 0.029,
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.1905,
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.4211,
+        "difficulty": "2-hop"
+      }
+    },
+    "q15": {
+      "p1_llm_only": {
+        "f1": -0.046,
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.086,
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.2221,
+        "difficulty": "2-hop"
+      }
+    },
+    "q16": {
+      "p1_llm_only": {
+        "f1": 0.2541,
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.1727,
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.4183,
+        "difficulty": "2-hop"
+      }
+    },
+    "q17": {
+      "p1_llm_only": {
+        "f1": 0.0855,
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.3258,
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.3612,
+        "difficulty": "2-hop"
+      }
+    },
+    "q18": {
+      "p1_llm_only": {
+        "f1": 0.0319,
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.1007,
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.053,
+        "difficulty": "2-hop"
+      }
+    },
+    "q19": {
+      "p1_llm_only": {
+        "f1": 0.3504,
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.1341,
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.3517,
+        "difficulty": "2-hop"
+      }
+    },
+    "q20": {
+      "p1_llm_only": {
+        "f1": -0.0461,
+        "difficulty": "2-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.0648,
+        "difficulty": "2-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.0837,
+        "difficulty": "2-hop"
+      }
+    },
+    "q21": {
+      "p1_llm_only": {
+        "f1": -0.0724,
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.1384,
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.3561,
+        "difficulty": "3-hop"
+      }
+    },
+    "q22": {
+      "p1_llm_only": {
+        "f1": 0.1177,
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.1154,
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.3924,
+        "difficulty": "3-hop"
+      }
+    },
+    "q23": {
+      "p1_llm_only": {
+        "f1": -0.0255,
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.0945,
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.1339,
+        "difficulty": "3-hop"
+      }
+    },
+    "q24": {
+      "p1_llm_only": {
+        "f1": -0.084,
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "f1": -0.057,
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.1073,
+        "difficulty": "3-hop"
+      }
+    },
+    "q25": {
+      "p1_llm_only": {
+        "f1": -0.0049,
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.2675,
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.4351,
+        "difficulty": "3-hop"
+      }
+    },
+    "q26": {
+      "p1_llm_only": {
+        "f1": -0.0742,
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.1382,
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.0739,
+        "difficulty": "3-hop"
+      }
+    },
+    "q27": {
+      "p1_llm_only": {
+        "f1": -0.0081,
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.0792,
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.2249,
+        "difficulty": "3-hop"
+      }
+    },
+    "q28": {
+      "p1_llm_only": {
+        "f1": 0.0112,
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.25,
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.3229,
+        "difficulty": "3-hop"
+      }
+    },
+    "q29": {
+      "p1_llm_only": {
+        "f1": -0.1103,
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.0616,
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.1435,
+        "difficulty": "3-hop"
+      }
+    },
+    "q30": {
+      "p1_llm_only": {
+        "f1": 0.1161,
+        "difficulty": "3-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.1457,
+        "difficulty": "3-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.3471,
+        "difficulty": "3-hop"
+      }
+    },
+    "q31": {
+      "p1_llm_only": {
+        "f1": -0.1614,
+        "difficulty": "4-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.0757,
+        "difficulty": "4-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.1253,
+        "difficulty": "4-hop"
+      }
+    },
+    "q32": {
+      "p1_llm_only": {
+        "f1": -0.1845,
+        "difficulty": "4-hop"
+      },
+      "p2_basic_rag": {
+        "f1": -0.0129,
+        "difficulty": "4-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.2361,
+        "difficulty": "4-hop"
+      }
+    },
+    "q33": {
+      "p1_llm_only": {
+        "f1": 0.0252,
+        "difficulty": "4-hop"
+      },
+      "p2_basic_rag": {
+        "f1": -0.0324,
+        "difficulty": "4-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.3677,
+        "difficulty": "4-hop"
+      }
+    },
+    "q34": {
+      "p1_llm_only": {
+        "f1": 0.0309,
+        "difficulty": "4-hop"
+      },
+      "p2_basic_rag": {
+        "f1": 0.125,
+        "difficulty": "4-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.2874,
+        "difficulty": "4-hop"
+      }
+    },
+    "q35": {
+      "p1_llm_only": {
+        "f1": 0.0613,
+        "difficulty": "4-hop"
+      },
+      "p2_basic_rag": {
+        "f1": -0.0234,
+        "difficulty": "4-hop"
+      },
+      "p3_graphrag": {
+        "f1": 0.2051,
+        "difficulty": "4-hop"
+      }
+    },
+    "q36": {
+      "p1_llm_only": {
+        "f1": -0.0234,
+        "difficulty": "hybrid-graph-text"
+      },
+      "p2_basic_rag": {
+        "f1": 0.0802,
+        "difficulty": "hybrid-graph-text"
+      },
+      "p3_graphrag": {
+        "f1": -0.0219,
+        "difficulty": "hybrid-graph-text"
+      }
+    },
+    "q37": {
+      "p1_llm_only": {
+        "f1": -0.1206,
+        "difficulty": "hybrid-graph-text"
+      },
+      "p2_basic_rag": {
+        "f1": 0.1032,
+        "difficulty": "hybrid-graph-text"
+      },
+      "p3_graphrag": {
+        "f1": 0.1548,
+        "difficulty": "hybrid-graph-text"
+      }
+    },
+    "q38": {
+      "p1_llm_only": {
+        "f1": -0.1289,
+        "difficulty": "hybrid-graph-text"
+      },
+      "p2_basic_rag": {
+        "f1": -0.0347,
+        "difficulty": "hybrid-graph-text"
+      },
+      "p3_graphrag": {
+        "f1": 0.1376,
+        "difficulty": "hybrid-graph-text"
+      }
+    },
+    "q39": {
+      "p1_llm_only": {
+        "f1": -0.0754,
+        "difficulty": "hybrid-graph-text"
+      },
+      "p2_basic_rag": {
+        "f1": 0.1139,
+        "difficulty": "hybrid-graph-text"
+      },
+      "p3_graphrag": {
+        "f1": 0.0023,
+        "difficulty": "hybrid-graph-text"
+      }
+    },
+    "q40": {
+      "p1_llm_only": {
+        "f1": -0.1129,
+        "difficulty": "hybrid-graph-text"
+      },
+      "p2_basic_rag": {
+        "f1": 0.068,
+        "difficulty": "hybrid-graph-text"
+      }
+    }
+  },
+  "summary": {
+    "p1_llm_only": {
+      "avg_f1": 0.0756,
+      "n": 40,
+      "by_difficulty": {
+        "1-hop": 0.2681,
+        "2-hop": 0.1166,
+        "3-hop": -0.0134,
+        "4-hop": -0.0457,
+        "hybrid-graph-text": -0.0922
+      }
+    },
+    "p2_basic_rag": {
+      "avg_f1": 0.1866,
+      "n": 40,
+      "by_difficulty": {
+        "1-hop": 0.3776,
+        "2-hop": 0.1993,
+        "3-hop": 0.1234,
+        "4-hop": 0.0264,
+        "hybrid-graph-text": 0.0661
+      }
+    },
+    "p3_graphrag": {
+      "avg_f1": 0.3149,
+      "n": 39,
+      "by_difficulty": {
+        "1-hop": 0.5212,
+        "2-hop": 0.3037,
+        "3-hop": 0.2537,
+        "4-hop": 0.2443,
+        "hybrid-graph-text": 0.0682
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "case_id": "CASE-1778959429",
+  "generated_at": "2026-05-17T00:53:49.531269",
+  "input_type": "transaction",
+  "input_data": {
+    "type": "CASH_OUT",
+    "amount": 1096187.24,
+    "nameOrig": "C77163673",
+    "nameDest": "C644345897",
+    "oldbalanceOrg": 1096187.24,
+    "newbalanceOrig": 0.0,
+    "oldbalanceDest": 0.0,
+    "newbalanceDest": 1096187.24
+  },
+  "entity_check": {
+    "sender_matches": [],
+    "receiver_matches": []
+  },
+  "graphrag_analysis": "As an AML compliance analyst, I have reviewed the provided transaction details. Here's an analysis based on FinCEN guidance:\n\n### Money Laundering Typologies\n\nThe transaction, a cash-out of $1,096,187.24 from account C77163673 to account C644345897, strongly suggests the **Structuring/Smurfing** typology. The movement of such a large sum in a single transaction, depleting the sender's account to zero, could indicate an attempt to bypass reporting thresholds. Depending on further context, this could also be related to **Placement** (initial entry of illicit funds) or **Layering** (obscuring the origin of funds through complex transactions).\n\n### SAR Filing Recommendation\n\n**A Suspicious Activity Report (SAR) should be filed.** The transaction exhibits several red flags:\n\n*   **Unusual Size and Nature:** A single cash-out exceeding $1 million is highly unusual and warrants investigation.\n*   **Complete Depletion of Balance:** The sender's account balance dropping to $0.00 immediately after the transaction suggests a rapid movement of funds, potentially to distance the account from illicit activity or avoid detection.\n*   **Potential for Structuring:** The large cash amount raises concerns about attempts to circumvent reporting requirements.\n\nWhile further investigation into the source of funds and legitimacy of the transaction is necessary, the current information meets the criteria for suspicion.\n\n### Applicable CFR or BSA Citations\n\nThe following regulations and statutes are applicable:\n\n*   **31 CFR \u00a7 1020.320 (Reporting of suspicious transactions):** Mandates reporting of suspicious transactions of $5,000 or more involving illegal activities, evasion of BSA requirements, or lacking a lawful purpose.\n*   **31 CFR \u00a7 1010.370 (Reports of cash transactions):** Relevant if the cash-out is linked to underlying cash transactions that may have been structured to avoid Currency Transaction Reporting (CTR) requirements (31 CFR \u00a7 1010.311).\n*   **31 U.S.C. \u00a7 5318(g) (Reports of suspicious transactions):** The statutory foundation for SAR filing requirements.\n*   **31 U.S.C. \u00a7 5324 (Structuring transactions to evade reporting requirements):** Prohibits structuring transactions to avoid BSA reporting, which may be relevant if this cash-out is a result of such activity.",
+  "risk_score": 55,
+  "risk_band": "MEDIUM",
+  "risk_signals": [
+    "Amount $1,096,187.24 exceeds $10K CTR threshold (31 CFR \u00a7 1010.311)",
+    "Sender's account fully drained \u2014 placement-stage indicator",
+    "Receiver account had zero balance \u2014 potential mule account",
+    "Single-transaction amount unusually large",
+    "Structuring/smurfing typology identified"
+  ],
+  "recommended_actions": [
+    "Refer to compliance team for analyst review",
+    "Document findings in case management system",
+    "Monitor account for additional suspicious patterns"
+  ],
+  "regulatory_citations": [
+    "31 CFR \u00a7 1020.320",
+    "31 CFR \u00a7 1010.370",
+    "31 CFR \u00a7 1010.311",
+    "31 U.S.C. \u00a7 5318",
+    "31 U.S.C. \u00a7 5324",
+    "FinCEN guidance"
+  ],
+  "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nA CASH_OUT of $1,096,187.24 was processed from account C77163673 to account C644345897. The sender's balance moved from $1,096,187.24 to $0.00; the receiver's balance moved from $0.00 to $1,096,187.24.\n\nCompliance analysis indicates: As an AML compliance analyst, I have reviewed the provided transaction details. Here's an analysis based on FinCEN guidance:  ### Money Laundering Typologies  The transaction, a cash-out of $1,096,187.24 from account C77163673 to account C644345897, strongly suggests the **Structuring/Smurfing** typology. The movement of such a large sum in a single transaction, depleting the sender's account to z...\n\nThis activity warrants enhanced monitoring and analyst review pursuant to applicable BSA/AML procedures.",
+  "latency_seconds": 18.33,
+  "tokens": 2635
+}

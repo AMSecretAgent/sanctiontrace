@@ -1,0 +1,111 @@
+﻿docker : [I0517 13:48:33241004, 1 embedding_services.py:37] request_id=None instantiated AI model_name=models/gemini-embedding-001 with dimensions=1536
+At line:1 char:1
++ docker logs graphrag --tail 300 2>&1 | Out-File -FilePath graphrag_cr ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([I0517 13:48:33...dimensions=1536:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+/usr/local/lib/python3.11/site-packages/pyTigerGraph/common/base.py:200: DeprecationWarning: The `useCert` parameter is deprecated; the need for a CA certificate is now determined by URL 
+scheme.
+  warnings.warn(
+--- Logging error ---
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 1110, in emit
+    msg = self.format(record)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 953, in format
+    return fmt.format(record)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 689, in format
+    record.asctime = self.formatTime(record, self.datefmt)
+500 Server Error: Internal Server Error for url: https://tg-41fa94ff-1870-4b3b-9ad3-bf4da2c5b2a4.tg-2635877100.i.tgcloud.io:443/restpp/version
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/code/common/logs/log.py", line 12, in formatTime
+    return utc_datetime.strftime("%m%d %H:%M:%S%f,")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: sys.meta_path is None, Python is likely shutting down
+Call stack:
+  File "/code/common/embeddings/tigergraph_embedding_store.py", line 547, in __del__
+    logger.info("TigerGraphEmbeddingStore destructed.")
+Message: 'TigerGraphEmbeddingStore destructed.'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 1110, in emit
+    msg = self.format(record)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 953, in format
+    return fmt.format(record)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 689, in format
+    record.asctime = self.formatTime(record, self.datefmt)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/code/common/logs/log.py", line 12, in formatTime
+    return utc_datetime.strftime("%m%d %H:%M:%S%f,")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: sys.meta_path is None, Python is likely shutting down
+Call stack:
+  File "/code/common/embeddings/tigergraph_embedding_store.py", line 547, in __del__
+    logger.info("TigerGraphEmbeddingStore destructed.")
+Message: 'TigerGraphEmbeddingStore destructed.'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 1110, in emit
+    msg = self.format(record)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 953, in format
+    return fmt.format(record)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 689, in format
+    record.asctime = self.formatTime(record, self.datefmt)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/code/common/logs/log.py", line 12, in formatTime
+    return utc_datetime.strftime("%m%d %H:%M:%S%f,")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: sys.meta_path is None, Python is likely shutting down
+Call stack:
+  File "/code/common/embeddings/tigergraph_embedding_store.py", line 547, in __del__
+    logger.info("TigerGraphEmbeddingStore destructed.")
+Message: 'TigerGraphEmbeddingStore destructed.'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 1110, in emit
+    msg = self.format(record)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 953, in format
+    return fmt.format(record)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 689, in format
+    record.asctime = self.formatTime(record, self.datefmt)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/code/common/logs/log.py", line 12, in formatTime
+    return utc_datetime.strftime("%m%d %H:%M:%S%f,")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: sys.meta_path is None, Python is likely shutting down
+Call stack:
+  File "/code/common/embeddings/tigergraph_embedding_store.py", line 547, in __del__
+    logger.info("TigerGraphEmbeddingStore destructed.")
+Message: 'TigerGraphEmbeddingStore destructed.'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 1110, in emit
+    msg = self.format(record)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 953, in format
+    return fmt.format(record)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/logging/__init__.py", line 689, in format
+    record.asctime = self.formatTime(record, self.datefmt)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/code/common/logs/log.py", line 12, in formatTime
+    return utc_datetime.strftime("%m%d %H:%M:%S%f,")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ImportError: sys.meta_path is None, Python is likely shutting down
+Call stack:
+  File "/code/common/embeddings/tigergraph_embedding_store.py", line 547, in __del__
+    logger.info("TigerGraphEmbeddingStore destructed.")
+Message: 'TigerGraphEmbeddingStore destructed.'
+Arguments: ()

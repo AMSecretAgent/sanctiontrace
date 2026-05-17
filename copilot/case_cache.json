@@ -1,0 +1,578 @@
+{
+  "7aecd6a4751ca2101961d4171bd57c76": {
+    "case_id": "CASE-1778967364",
+    "generated_at": "2026-05-17T03:06:04.390098",
+    "input_type": "transaction",
+    "input_data": {
+      "type": "CASH_OUT",
+      "amount": 1096187.24,
+      "nameOrig": "C77163673",
+      "nameDest": "C644345897",
+      "oldbalanceOrg": 1096187.24,
+      "newbalanceOrig": 0.0,
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 1096187.24
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, I have reviewed the provided transaction details. Here's an analysis based on FinCEN guidance:\n\n### Money Laundering Typologies\n\nThe transaction, a cash-out of $1,096,187.24 from account C77163673 to account C644345897, strongly suggests the **Structuring/Smurfing** typology. The movement of such a large sum in a single transaction, depleting the sender's account to zero, could indicate an attempt to bypass reporting thresholds. Depending on further context, this could also be related to **Placement** (initial entry of illicit funds) or **Layering** (obscuring the origin of funds through complex transactions).\n\n### SAR Filing Recommendation\n\n**A Suspicious Activity Report (SAR) should be filed.** The transaction exhibits several red flags:\n\n*   **Unusual Size and Nature:** A single cash-out exceeding $1 million is highly unusual and warrants investigation.\n*   **Complete Depletion of Balance:** The sender's account balance dropping to $0.00 immediately after the transaction suggests a rapid movement of funds, potentially to distance the account from illicit activity or avoid detection.\n*   **Potential for Structuring:** The large cash amount raises concerns about attempts to circumvent reporting requirements.\n\nWhile further investigation into the source of funds and legitimacy of the transaction is necessary, the current information meets the criteria for suspicion.\n\n### Applicable CFR or BSA Citations\n\nThe following regulations and statutes are applicable:\n\n*   **31 CFR \u00a7 1020.320 (Reporting of suspicious transactions):** Mandates reporting of suspicious transactions of $5,000 or more involving illegal activities, evasion of BSA requirements, or lacking a lawful purpose.\n*   **31 CFR \u00a7 1010.370 (Reports of cash transactions):** Relevant if the cash-out is linked to underlying cash transactions that may have been structured to avoid Currency Transaction Reporting (CTR) requirements (31 CFR \u00a7 1010.311).\n*   **31 U.S.C. \u00a7 5318(g) (Reports of suspicious transactions):** The statutory foundation for SAR filing requirements.\n*   **31 U.S.C. \u00a7 5324 (Structuring transactions to evade reporting requirements):** Prohibits structuring transactions to avoid BSA reporting, which may be relevant if this cash-out is a result of such activity.",
+    "risk_score": 55,
+    "risk_band": "MEDIUM",
+    "risk_signals": [
+      "Amount $1,096,187.24 exceeds $10K CTR threshold (31 CFR \u00a7 1010.311)",
+      "Sender's account fully drained \u2014 placement-stage indicator",
+      "Receiver account had zero balance \u2014 potential mule account",
+      "Single-transaction amount unusually large",
+      "Structuring/smurfing typology identified"
+    ],
+    "recommended_actions": [
+      "Refer to compliance team for analyst review",
+      "Document findings in case management system",
+      "Monitor account for additional suspicious patterns"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1020.320",
+      "31 CFR \u00a7 1010.370",
+      "31 CFR \u00a7 1010.311",
+      "31 U.S.C. \u00a7 5318",
+      "31 U.S.C. \u00a7 5324",
+      "FinCEN guidance"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nA CASH_OUT of $1,096,187.24 was processed from account C77163673 to account C644345897. The sender's balance moved from $1,096,187.24 to $0.00; the receiver's balance moved from $0.00 to $1,096,187.24.\n\nCompliance analysis indicates: As an AML compliance analyst, I have reviewed the provided transaction details. Here's an analysis based on FinCEN guidance:  ### Money Laundering Typologies  The transaction, a cash-out of $1,096,187.24 from account C77163673 to account C644345897, strongly suggests the **Structuring/Smurfing** typology. The movement of such a large sum in a single transaction, depleting the sender's account to z...\n\nThis activity warrants enhanced monitoring and analyst review pursuant to applicable BSA/AML procedures.",
+    "latency_seconds": 26.35,
+    "tokens": 2635,
+    "from_cache": false
+  },
+  "fa46a5899e12e2763ca42f2c8c6aa784": {
+    "case_id": "CASE-1778970775",
+    "generated_at": "2026-05-17T04:02:55.610473",
+    "input_type": "transaction",
+    "input_data": {
+      "type": "TRANSFER",
+      "amount": 250000.0,
+      "nameOrig": "C12345678",
+      "nameDest": "BANCO NACIONAL DE CUBA",
+      "oldbalanceOrg": 250000.0,
+      "newbalanceOrig": 0.0,
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 250000.0
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": [
+        {
+          "name": "BANCO NACIONAL DE CUBA",
+          "score": 100,
+          "program": "CUBA",
+          "type": "\u2014",
+          "sdn_number": 306,
+          "remarks": "a.k.a. 'BNC'."
+        },
+        {
+          "name": "INSTITUTO NACIONAL DE TURISMO DE CUBA",
+          "score": 84,
+          "program": "CUBA",
+          "type": "\u2014",
+          "sdn_number": 1042,
+          "remarks": null
+        }
+      ]
+    },
+    "graphrag_analysis": "As an AML compliance analyst, I would assess this $250,000 transfer from account C12345678 to BANCO NACIONAL DE CUBA as follows:\n\n**1. Money Laundering Typologies:**\n\n*   **Structuring/Smurfing (Potential):** Although this is a single large transfer, the immediate depletion of the sender's balance to zero and the destination to a foreign bank could suggest an attempt to move funds quickly and obscure their origin or destination. If this were part of a pattern of smaller transfers designed to avoid reporting thresholds, it would be a clearer indicator of structuring.\n*   **Trade-Based Money Laundering (Potential):** Transfers to state-owned banks in Cuba can be associated with trade activities, a common avenue for money laundering. The specific nature of this transaction is unknown, but the destination raises a flag.\n*   **Sanctions Evasion (Potential):** Depending on the sender's identity and the nature of the funds, this transaction might be related to evading sanctions against Cuba or specific Cuban entities. Banco Nacional de Cuba is a state-owned entity, and transactions with such entities are subject to scrutiny.\n\n**2. SAR Filing Recommendation:**\n\nA Suspicious Activity Report (SAR) should be filed due to the following factors:\n\n*   **High-Value Transaction to a High-Risk Jurisdiction:** A $250,000 transfer to Banco Nacional de Cuba, a state-owned bank in a jurisdiction often associated with higher AML/CFT risks and potential sanctions, is inherently suspicious.\n*   **Complete Depletion of Sender's Account:** The sender's balance dropping from $250,000 to $0.00 immediately after the transfer indicates a deliberate movement of all available funds, which can be a red flag for attempts to disburse illicit proceeds.\n*   **Lack of Apparent Legitimate Purpose:** Based on the provided context, without additional information on the sender, the purpose of the transfer, or the relationship between the sender and receiver, the transaction appears unusual and lacks a clear, legitimate justification.\n\n**3. Applicable CFR or BSA Citations:**\n\n*   **31 CFR \u00a7 1020.320:** This regulation mandates the reporting of suspicious transactions to FinCEN, which is applicable here.\n*   **31 CFR \u00a7 1010.370:** This general regulation under the Bank Secrecy Act (BSA) outlines the requirement for filing SARs.\n*   **31 U.S.C. \u00a7 5318(g):** This section of the BSA requires financial institutions to report suspicious transactions.\n*   **31 CFR \u00a7 1010.180:** This regulation pertains to recordkeeping requirements for funds transfers, which is crucial for further investigation.\n*   **Office of Foreign Assets Control (OFAC) Regulations:** Depending on existing sanctions against Cuba and the parties involved, OFAC regulations may also be relevant, especially concerning transactions with state-owned entities like Banco Nacional de Cuba.\n\n**Further Actions:**\n\nBeyond filing a SAR, it is recommended to gather more information regarding the sender, the purpose of the transfer, and any existing relationship with Banco Nacional de Cuba. This would involve reviewing customer due diligence (CDD) information and transaction history.",
+    "risk_score": 100,
+    "risk_band": "HIGH",
+    "risk_signals": [
+      "Receiver name matches OFAC SDN 'BANCO NACIONAL DE CUBA' (100% confidence, CUBA)",
+      "Amount $250,000.00 exceeds $10K CTR threshold (31 CFR \u00a7 1010.311)",
+      "Sender's account fully drained \u2014 placement-stage indicator",
+      "Receiver account had zero balance \u2014 potential mule account",
+      "Single-transaction amount unusually large",
+      "Structuring/smurfing typology identified",
+      "Trade-based money laundering indicators"
+    ],
+    "recommended_actions": [
+      "File Suspicious Activity Report (SAR) within 30 calendar days per 31 CFR \u00a7 1020.320",
+      "Freeze or restrict the account pending investigation",
+      "Escalate to senior compliance officer for review",
+      "Conduct Enhanced Due Diligence (EDD) on all parties"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1020.320",
+      "31 CFR \u00a7 1010.370",
+      "31 CFR \u00a7 1010.180",
+      "31 U.S.C. \u00a7 5318"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nA TRANSFER of $250,000.00 was processed from account C12345678 to account BANCO NACIONAL DE CUBA. The sender's balance moved from $250,000.00 to $0.00; the receiver's balance moved from $0.00 to $250,000.00.\n\nCounterparty name matches OFAC SDN entity 'BANCO NACIONAL DE CUBA' under the CUBA sanctions program at 100% fuzzy-match confidence. This designation requires further screening and potential transaction blocking.\n\nCompliance analysis indicates: As an AML compliance analyst, I would assess this $250,000 transfer from account C12345678 to BANCO NACIONAL DE CUBA as follows:  **1. Money Laundering Typologies:**  *   **Structuring/Smurfing (Potential):** Although this is a single large transfer, the immediate depletion of the sender's balance to zero and the destination to a foreign bank could suggest an attempt to move funds quickly and obsc...\n\nBased on the combined risk signals, this activity warrants the filing of a Suspicious Activity Report (SAR) within 30 calendar days, pursuant to 31 CFR \u00a7 1020.320.",
+    "latency_seconds": 22.59,
+    "tokens": 2849,
+    "from_cache": false
+  },
+  "6ca3205e09d68409392c0e564cec056b": {
+    "case_id": "CASE-1778971011",
+    "generated_at": "2026-05-17T04:06:51.274019",
+    "input_type": "scenario",
+    "input_data": {
+      "scenario": "A customer has been making 12 cash deposits between $8,500 and $9,500 each across 4 different bank branches in 5 days, totaling $108,000. The customer has no clear source-of-funds documentation."
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, the scenario presented raises several significant red flags indicative of potential money laundering or structuring activities.\n\n**Red Flags Identified:**\n\n*   **Structuring/Smurfing:** The customer's pattern of making 12 cash deposits, each between $8,500 and $9,500, across four different branches over five days, totaling $108,000, strongly suggests an attempt to avoid the Currency Transaction Reporting (CTR) threshold of $10,000. This is a classic indicator of structuring.\n*   **High Volume of Cash Transactions:** A large number of cash deposits, especially when aggregated, can signal illicit activity, as legitimate businesses typically utilize more diverse transaction methods.\n*   **Lack of Clear Source of Funds Documentation:** The absence of documentation to substantiate the origin of such a substantial cash amount is a major concern, as legitimate funds should have a traceable source.\n*   **Geographic Dispersion:** The use of multiple bank branches may be an attempt to obscure the transaction pattern and evade detection by branch staff.\n\n**Recommended Compliance Actions:**\n\n1.  **Immediate Enhanced Due Diligence (EDD):** The customer's account should be placed under EDD to gather more detailed information regarding their business, expected transaction volumes, and the source of their funds.\n2.  **Internal Suspicious Activity Report (SAR) Filing:** An internal SAR should be prepared and filed with the bank's compliance department, detailing the transaction patterns, the lack of source of funds, and the potential for structuring.\n3.  **Investigate Source of Funds:** The customer must be requested to provide detailed and verifiable documentation for the source of the $108,000 in cash. This could include loan agreements, asset sale documents, or inheritance records. Failure to provide satisfactory documentation will further strengthen suspicion.\n4.  **Monitor Account Activity:** All future transactions for this customer should be closely monitored, with any unusual activity, particularly cash deposits or withdrawals, being flagged.\n5.  **Consider Account Closure:** If the customer cannot provide a satisfactory explanation for the source of funds or if suspicious activity persists, account closure should be considered, along with filing a SAR with the relevant regulatory authorities.\n\n**Regulatory Citations:**\n\n*   **Bank Secrecy Act (BSA):** The BSA mandates financial institutions to report suspicious activities to combat money laundering and terrorist financing. Structuring transactions to evade CTR reporting is a direct violation of the BSA.\n    *   **31 CFR \u00a7 1020.320 (Reporting of suspicious transactions):** This regulation requires SARs for transactions of $5,000 or more where the institution knows, suspects, or has reason to suspect the transaction involves funds derived from illegal activities or is designed to evade BSA requirements, including 31 U.S.C. 5313 and 31 CFR 1010.311 and 1010.313.\n    *   **31 CFR \u00a7 1010.311 (Reports required for currency transactions):** This regulation mandates CTR filings for currency transactions exceeding $10,000, and structuring is an attempt to evade this requirement.\n*   **USA PATRIOT Act:** Title III of the USA PATRIOT Act, specifically Section 352, enhances the BSA by expanding reporting requirements and strengthening due diligence measures for financial institutions to detect and report money laundering activities.",
+    "risk_score": 5,
+    "risk_band": "LOW",
+    "risk_signals": [
+      "Structuring/smurfing typology identified"
+    ],
+    "recommended_actions": [
+      "No immediate action required",
+      "Continue normal transaction monitoring"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1020.320",
+      "31 CFR 1010.311",
+      "31 CFR \u00a7 1010.311",
+      "31 U.S.C. 5313"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nCompliance analysis indicates: As an AML compliance analyst, the scenario presented raises several significant red flags indicative of potential money laundering or structuring activities.  **Red Flags Identified:**  *   **Structuring/Smurfing:** The customer's pattern of making 12 cash deposits, each between $8,500 and $9,500, across four different branches over five days, totaling $108,000, strongly suggests an attempt to avo...\n\nThis activity falls within expected transaction parameters and requires no immediate action.",
+    "latency_seconds": 25.86,
+    "tokens": 2916,
+    "from_cache": false
+  },
+  "777933ae98b2be9029759e5b98fffac1": {
+    "case_id": "CASE-1778972039",
+    "generated_at": "2026-05-17T04:23:59.063128",
+    "input_type": "transaction",
+    "input_data": {
+      "type": "CASH_OUT",
+      "amount": 94865.7,
+      "nameOrig": "C110136578",
+      "nameDest": "C1161545563",
+      "oldbalanceOrg": 2542.0,
+      "newbalanceOrig": 0.0,
+      "oldbalanceDest": 340733.32,
+      "newbalanceDest": 435599.02
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, this transaction warrants a thorough review due to several red flags indicating potential money laundering typologies.\n\n### Money Laundering Typologies\n\n*   **Structuring/Smurfing:** The cash-out of $94,865.70 from an account with an initial balance of $2,542.00, which then drops to $0.00, strongly suggests that the funds may not be legitimate and could be an attempt to move illicit funds. While this single transaction is large, it might be part of a larger pattern of breaking down funds into smaller amounts or using accounts with low apparent balances to obscure the origin of funds.\n*   **Layering:** The movement of a substantial sum between accounts, especially when the source of funds is unclear, is a common layering technique to distance illicit proceeds from their illegal origin.\n*   **Unusual Transaction Size/Activity:** The magnitude of the cash-out relative to the sender's balance is highly unusual and requires further investigation. The significant increase in the receiver's balance could indicate the consolidation of funds from various sources or an attempt to absorb a large sum.\n\n### SAR Filing Recommendation\n\n**Yes, a Suspicious Activity Report (SAR) should likely be filed.** The transaction exhibits multiple red flags that meet the criteria for suspicious activity:\n\n*   **Disproportionate Transaction Size:** The cash-out amount is significantly larger than the sender's apparent balance.\n*   **Potential for Structuring:** The complete depletion of the sender's account after such a large outgoing transaction raises concerns about the legitimacy of the funds.\n*   **Lack of Apparent Legitimate Purpose:** Without additional context, the reason for such a large cash-out from a low-balance account is unclear and suspicious.\n\n### Applicable CFR and BSA Citations\n\nThe following regulations are relevant to this transaction:\n\n*   **31 CFR \u00a7 1020.320 (Reporting of suspicious transactions):** This regulation mandates the reporting of suspicious transactions to FinCEN, including those involving funds derived from illegal activities or designed to evade BSA requirements.\n*   **31 CFR \u00a7 1010.370 (General recordkeeping requirements):** This section emphasizes the importance of maintaining records that support the identification and reporting of suspicious activities.\n*   **31 U.S.C. \u00a7 5318(g) (Reports of suspicious transactions):** This statute provides the legal basis for requiring financial institutions to report suspicious transactions to FinCEN.\n\n### Recommended Next Steps\n\nAs an AML compliance analyst, the following actions are recommended:\n\n1.  **Investigate the source of funds:** Determine the origin of the $94,865.70. Was it a recent deposit, and if so, what was its nature (e.g., wire, check, cash)?\n2.  **Review customer profiles:** Examine the transaction history and profiles of both the sender (C110136578) and receiver (C1161545563) accounts for any prior red flags or unusual activity.\n3.  **Assess the relationship:** Understand any existing relationship between the sender and receiver.\n4.  **Document findings:** Maintain detailed records of all investigative steps and findings.\n5.  **File a SAR:** If the investigation confirms suspicion, file a SAR with FinCEN, providing a comprehensive account of the transaction, identified red flags, and investigative actions taken.",
+    "risk_score": 35,
+    "risk_band": "LOW",
+    "risk_signals": [
+      "Amount $94,865.70 exceeds $10K CTR threshold (31 CFR \u00a7 1010.311)",
+      "Sender's account fully drained \u2014 placement-stage indicator",
+      "Structuring/smurfing typology identified"
+    ],
+    "recommended_actions": [
+      "No immediate action required",
+      "Continue normal transaction monitoring"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1020.320",
+      "31 CFR \u00a7 1010.370",
+      "31 U.S.C. \u00a7 5318"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nA CASH_OUT of $94,865.70 was processed from account C110136578 to account C1161545563. The sender's balance moved from $2,542.00 to $0.00; the receiver's balance moved from $340,733.32 to $435,599.02.\n\nCompliance analysis indicates: As an AML compliance analyst, this transaction warrants a thorough review due to several red flags indicating potential money laundering typologies.  ### Money Laundering Typologies  *   **Structuring/Smurfing:** The cash-out of $94,865.70 from an account with an initial balance of $2,542.00, which then drops to $0.00, strongly suggests that the funds may not be legitimate and could be an attempt ...\n\nThis activity falls within expected transaction parameters and requires no immediate action.",
+    "latency_seconds": 20.72,
+    "tokens": 2902,
+    "from_cache": false
+  },
+  "cc8a8b2b4597f9702aad0a505f4f1218": {
+    "case_id": "CASE-1778972402",
+    "generated_at": "2026-05-17T04:30:02.844536",
+    "input_type": "scenario",
+    "input_data": {
+      "scenario": "A customer has been making 2 cash deposits between $8,500 and $9,500 each across 4 different bank branches in 5 days, totaling $108,000. The customer has no clear source-of-funds documentation."
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, I have identified several red flags in this scenario that warrant immediate attention and action:\n\n**Red Flags:**\n\n*   **Structuring/Smurfing:** The customer is making multiple cash deposits ranging from $8,500 to $9,500, which are just below the $10,000 Currency Transaction Reporting (CTR) threshold. This pattern, occurring across four different bank branches within a five-day period, strongly suggests an attempt to evade CTR reporting requirements.\n*   **High Volume of Cash Transactions:** The total cash deposits of $108,000 within a mere five days represent a significant sum, especially when unaccompanied by clear documentation of the source of funds.\n*   **Lack of Clear Source of Funds Documentation:** The absence of any verifiable documentation explaining the origin of such a substantial amount of cash is a critical concern and a common indicator of potentially illicit financial activity.\n*   **Geographic Dispersion of Transactions:** The customer's decision to conduct these transactions across four distinct bank branches could be an effort to circumvent detection by a single branch's monitoring systems.\n\n**Recommended Compliance Actions:**\n\n1.  **File a Suspicious Activity Report (SAR):** Given the presence of structuring indicators and the lack of source of funds documentation, a SAR should be filed promptly with the Financial Crimes Enforcement Network (FinCEN).\n    *   **Regulatory Citation:** 31 CFR \u00a7 1020.320 (Reporting of suspicious transactions by banks).\n2.  **Implement Enhanced Due Diligence (EDD):** The customer's account should be flagged for EDD. This process involves a more in-depth gathering of information regarding the customer's business, financial activities, and the verified source of their funds.\n    *   **Regulatory Citation:** 31 CFR \u00a7 1010.610 (Customer due diligence requirements).\n3.  **Investigate Source of Funds:** A comprehensive investigation must be conducted to ascertain the legitimate origin of the $108,000. This may necessitate requesting specific documentation from the customer, such as business records, loan agreements, or inheritance documents.\n    *   **Regulatory Citation:** The requirement to understand the customer and their transactions is fundamental to BSA/AML regulations, including 31 CFR \u00a7 1010.610.\n4.  **Review Transaction Monitoring Systems:** It is crucial to ensure that the bank's transaction monitoring systems are effectively configured to detect structuring patterns, particularly those that span multiple branches and occur within short timeframes.\n    *   **Regulatory Citation:** 31 CFR \u00a7 1020.210 (Internal controls for banks).\n5.  **Customer Communication (with caution):** Depending on the findings of the investigation and established internal policies, a carefully managed approach to communicating with the customer may be considered to gather further information. However, it is imperative to avoid alerting the customer to the investigation if a SAR is being filed.\n    *   **Regulatory Citation:** 31 CFR \u00a7 1010.180 (Prohibition of the dissemination of suspicious activity information - anti-tip-off rule). This regulation mandates that any communication must be handled with extreme care to prevent tipping off the customer.\n6.  **Internal Training:** This scenario presents a valuable opportunity for internal training for branch staff and compliance personnel on the identification and reporting of suspicious transaction patterns.",
+    "risk_score": 20,
+    "risk_band": "LOW",
+    "risk_signals": [
+      "GraphRAG recommends SAR filing based on corpus",
+      "Structuring/smurfing typology identified"
+    ],
+    "recommended_actions": [
+      "No immediate action required",
+      "Continue normal transaction monitoring"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1020.320",
+      "31 CFR \u00a7 1010.610",
+      "31 CFR \u00a7 1020.210",
+      "31 CFR \u00a7 1010.180"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nCompliance analysis indicates: As an AML compliance analyst, I have identified several red flags in this scenario that warrant immediate attention and action:  **Red Flags:**  *   **Structuring/Smurfing:** The customer is making multiple cash deposits ranging from $8,500 to $9,500, which are just below the $10,000 Currency Transaction Reporting (CTR) threshold. This pattern, occurring across four different bank branches within ...\n\nThis activity falls within expected transaction parameters and requires no immediate action.",
+    "latency_seconds": 15.96,
+    "tokens": 2920,
+    "from_cache": false
+  },
+  "2cfc927b9925d35b404c483d74533c7f": {
+    "case_id": "CASE-1778972438",
+    "generated_at": "2026-05-17T04:30:38.498947",
+    "input_type": "scenario",
+    "input_data": {
+      "scenario": "A customer has been making 1122 cash deposits between $8,500 and $9,500 each across 4 different bank branches in 5 days, totaling $108,000. The customer has no clear source-of-funds documentation."
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, I have identified several significant red flags in this scenario:\n\n**Red Flags:**\n\n1.  **Structuring/Smurfing:** The customer is making numerous cash deposits just below the Currency Transaction Reporting Act (CTRA) threshold of $10,000. This pattern of depositing amounts slightly under $10,000 across multiple branches and over a short period strongly suggests an attempt to avoid triggering a Suspicious Activity Report (SAR) or Currency Transaction Report (CTR).\n2.  **High Volume of Cash Transactions:** 1122 cash deposits totaling $108,000 within 5 days is an exceptionally high volume and amount for typical legitimate business or personal transactions, especially without a clear source of funds.\n3.  **Lack of Clear Source of Funds Documentation:** The absence of documentation explaining the origin of such a large sum of cash is a major concern. Legitimate transactions typically have supporting documentation (e.g., invoices, sales receipts, loan agreements, inheritance documents).\n4.  **Multiple Branch Usage:** Utilizing four different bank branches for these deposits further supports the suspicion of an attempt to evade detection by a single branch or teller.\n\n**Recommended Compliance Actions:**\n\n1.  **Immediate SAR Filing:** Based on the identified red flags, a Suspicious Activity Report (SAR) must be filed immediately with the relevant Financial Intelligence Unit (e.g., FinCEN in the United States). The SAR should detail the customer's transaction patterns, the amounts, the dates, the branches used, and the lack of source of funds documentation.\n2.  **Enhanced Due Diligence (EDD):** The customer's account should be flagged for Enhanced Due Diligence. This involves a deeper investigation into the customer's background, business activities, and the source of their funds.\n3.  **Gather Additional Information:** Attempt to obtain further information from the customer regarding the source of the cash. Document all interactions and the customer's responses (or lack thereof).\n4.  **Transaction Monitoring Review:** Review the customer's entire transaction history for any other unusual activity, including withdrawals, transfers, or other deposit patterns.\n5.  **Internal Investigation:** Conduct an internal investigation to determine if any bank employees may have been complicit or negligent in allowing these transactions to proceed without scrutiny.\n6.  **Consider Account Closure:** If the customer cannot provide a satisfactory explanation for the source of funds or if the activity continues to be suspicious, consider closing the customer's account and filing a final SAR.\n\n**Regulatory Citations (Illustrative - specific regulations may vary by jurisdiction):**\n\n*   **Bank Secrecy Act (BSA) / USA PATRIOT Act:** These foundational laws require financial institutions to establish and maintain AML programs, including customer identification programs (CIP), due diligence, and reporting of suspicious activities. (e.g., 31 CFR Part 1020 for Banks).\n*   **31 CFR \u00a7 1020.320 (Suspicious Activity Reporting):** This regulation mandates the filing of SARs for transactions that are conducted or attempted by, at, or through the bank and which involve or aggregate to $5,000 or more, and the bank knows, suspects, or has reason to suspect that the transaction (or a pattern of transactions) involves funds derived from illegal activities; is designed to evade BSA requirements such as CTRs; or has no apparent lawful or business purpose or is not the type of transaction that the particular customer would normally engage in, and the bank has no reasonable explanation for the occurrence of the transaction.\n*   **31 CFR \u00a7 1010.370 (Structuring):** This section addresses the prohibition of structuring transactions to evade reporting requirements. The scenario clearly indicates structuring.\n*   **Financial Crimes Enforcement Network (FinCEN) Guidance:** Various advisories and guidance documents from FinCEN provide further details on identifying and reporting suspicious activities, including cash structuring and lack of source of funds.",
+    "risk_score": 5,
+    "risk_band": "LOW",
+    "risk_signals": [
+      "Structuring/smurfing typology identified"
+    ],
+    "recommended_actions": [
+      "No immediate action required",
+      "Continue normal transaction monitoring"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1020.320",
+      "31 CFR \u00a7 1010.370"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nCompliance analysis indicates: As an AML compliance analyst, I have identified several significant red flags in this scenario:  **Red Flags:**  1.  **Structuring/Smurfing:** The customer is making numerous cash deposits just below the Currency Transaction Reporting Act (CTRA) threshold of $10,000. This pattern of depositing amounts slightly under $10,000 across multiple branches and over a short period strongly suggests an atte...\n\nThis activity falls within expected transaction parameters and requires no immediate action.",
+    "latency_seconds": 17.56,
+    "tokens": 3079,
+    "from_cache": false
+  },
+  "e3dc09d3019831a5087f46f21d53c4be": {
+    "case_id": "CASE-1778972476",
+    "generated_at": "2026-05-17T04:31:16.130350",
+    "input_type": "transaction",
+    "input_data": {
+      "type": "CASH_OUT",
+      "amount": 14949.84,
+      "nameOrig": "C395257482",
+      "nameDest": "C1032986144",
+      "oldbalanceOrg": 14949.84,
+      "newbalanceOrig": 0.0,
+      "oldbalanceDest": 18161.79,
+      "newbalanceDest": 33111.63
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, I have reviewed the provided transaction details against FinCEN guidance. Here is an analysis:\n\n### Money Laundering Typologies\n\n*   **Structuring/Smurfing:** The transaction amount of $14,949.84 is notably close to the $10,000 threshold that typically triggers mandatory Currency Transaction Reports (CTRs) in the United States. This proximity suggests a potential attempt to evade reporting requirements by dividing larger sums into smaller, less conspicuous transactions. The sender's account balance dropping to $0.00 after this transaction further supports the notion of a significant outflow, possibly intended for distribution across multiple accounts or individuals.\n*   **Placement:** While not explicitly confirmed by the provided data, a cash-out of this magnitude could represent the initial placement of illicit funds into the financial system, particularly if the origin of these funds is suspect.\n\n### Recommendation for SAR Filing\n\nYes, a Suspicious Activity Report (SAR) should likely be filed. The key indicators supporting this recommendation are:\n\n*   **Transaction Amount Proximity to Threshold:** The amount is very close to the $10,000 CTR threshold, which is a strong indicator of potential structuring.\n*   **Sudden and Significant Outflow:** The sender's account balance being completely depleted from $14,949.84 to $0.00 is a red flag, especially if this is an unusual activity for the account.\n*   **Substantial Inflow to Receiver:** The receiver's balance increased by $14,949.84 (from $18,161.79 to $33,111.63), indicating a significant receipt of funds. When considered alongside the sender's outflow, this warrants further investigation.\n\nWhile definitive confirmation of money laundering requires additional context such as customer profiles, transaction history, and the nature of the business, the observed transaction characteristics strongly suggest the need for reporting under FinCEN guidance for suspicious activity.\n\n### Applicable CFR or BSA Citations\n\n*   **Bank Secrecy Act (BSA) of 1970:** This foundational legislation mandates financial institutions to aid in detecting and preventing money laundering. Relevant provisions include:\n    *   **31 CFR \u00a7 1020.311 (formerly 31 CFR \u00a7 103.22):** This regulation requires the filing of CTRs for currency transactions exceeding $10,000. Although this transaction is below the threshold, its proximity is a significant indicator of potential structuring to circumvent this reporting requirement.\n    *   **31 CFR \u00a7 1020.320 (formerly 31 CFR \u00a7 103.18):** This regulation mandates the reporting of suspicious transactions that are known or suspected to involve funds derived from illegal activities, are intended to disguise such funds, are designed to evade BSA regulations (like CTRs), or lack an apparent lawful or business purpose.\n\n*   **FinCEN Guidance:** FinCEN provides ongoing advisories and guidance that expand upon the BSA and its regulations. The principles of identifying and reporting suspicious transactions, particularly those involving structuring and unusual fund movements, are consistently highlighted in FinCEN's publications.",
+    "risk_score": 35,
+    "risk_band": "LOW",
+    "risk_signals": [
+      "Amount $14,949.84 exceeds $10K CTR threshold (31 CFR \u00a7 1010.311)",
+      "Sender's account fully drained \u2014 placement-stage indicator",
+      "Structuring/smurfing typology identified"
+    ],
+    "recommended_actions": [
+      "No immediate action required",
+      "Continue normal transaction monitoring"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1020.311",
+      "31 CFR \u00a7 103.22",
+      "31 CFR \u00a7 1020.320",
+      "31 CFR \u00a7 103.18",
+      "FinCEN guidance"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nA CASH_OUT of $14,949.84 was processed from account C395257482 to account C1032986144. The sender's balance moved from $14,949.84 to $0.00; the receiver's balance moved from $18,161.79 to $33,111.63.\n\nCompliance analysis indicates: As an AML compliance analyst, I have reviewed the provided transaction details against FinCEN guidance. Here is an analysis:  ### Money Laundering Typologies  *   **Structuring/Smurfing:** The transaction amount of $14,949.84 is notably close to the $10,000 threshold that typically triggers mandatory Currency Transaction Reports (CTRs) in the United States. This proximity suggests a potential atte...\n\nThis activity falls within expected transaction parameters and requires no immediate action.",
+    "latency_seconds": 17.47,
+    "tokens": 2852,
+    "from_cache": false
+  },
+  "35855d3c48c52625fe77c4124906b688": {
+    "case_id": "CASE-1778973431",
+    "generated_at": "2026-05-17T04:47:11.034775",
+    "input_type": "transaction",
+    "input_data": {
+      "type": "CASH_OUT",
+      "amount": 18627.02,
+      "nameOrig": "C175961135",
+      "nameDest": "C1711105800",
+      "oldbalanceOrg": 18627.02,
+      "newbalanceOrig": 0.0,
+      "oldbalanceDest": 147251.58,
+      "newbalanceDest": 165878.6
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, I have analyzed the provided transaction against FinCEN guidance. Here is my assessment:\n\n### 1. Money Laundering Typologies\n\nThe transaction involves a significant cash-out of $18,627.02 from account C175961135, which completely depletes its balance to $0.00. The funds are then transferred to account C1711105800, increasing its balance to $165,878.60. While the transaction itself is a cash-out, potential money laundering typologies to consider, pending further information, include:\n\n*   **Structuring/Smurfing:** This could be part of a larger scheme to break down illicit funds into smaller amounts to avoid detection. The complete depletion of the sender's account might suggest an attempt to move funds quickly.\n*   **Placement:** This transaction could represent the initial placement of illicit funds into the financial system, especially if the source of funds in account C175961135 is questionable.\n*   **Layering:** The movement of funds between accounts, particularly if followed by further transactions, could be a tactic to obscure the origin of the funds.\n\nIt is important to note that without additional context regarding the source of funds, customer profiles, and business relationships associated with these accounts, definitively identifying specific typologies beyond the general movement of funds is challenging.\n\n### 2. SAR Filing Recommendation\n\nBased solely on the provided transaction details, a Suspicious Activity Report (SAR) **should be considered for filing**. The following factors warrant further investigation and potential SAR filing:\n\n*   **High Dollar Amount:** The amount of $18,627.02 is substantial, particularly for a cash-out that results in the complete depletion of the sender's account.\n*   **Complete Depletion of Sender Account:** The sender's account balance dropping from $18,627.02 to $0.00 immediately after the transaction is unusual and could indicate an attempt to rapidly move all available funds, possibly to avoid scrutiny or to disassociate from the funds.\n*   **Significant Increase in Receiver Account Balance:** While the receiver's account already holds a substantial balance, the addition of $18,627.02 contributes to a further increase, which, when considered with other factors, could be suspicious.\n\n**Recommendation:** Further investigation is necessary. This should include reviewing the customer's profile, transaction history, the source of funds for account C175961135, and any known business relationships. If the investigation does not reveal a legitimate explanation for this transaction or if it aligns with known money laundering red flags, a SAR should be filed.\n\n### 3. Applicable CFR or BSA Citations\n\n*   **Bank Secrecy Act (BSA) of 1970:** This legislation mandates that financial institutions assist in detecting and preventing money laundering. Relevant provisions include:\n    *   **31 U.S.C. \u00a7 5318(g) (Reporting of suspicious transactions):** This section requires financial institutions to establish procedures for reporting suspicious transactions that may be relevant to a violation of law or regulation.\n*   **31 CFR \u00a7 1020.320 (Reports of suspicious transactions):** This regulation, specific to banks, outlines the requirements for filing SARs, including what constitutes a suspicious transaction and the filing timeframe. Transactions involving funds derived from illegal activities, designed to evade BSA requirements, or lacking an apparent lawful purpose generally trigger a SAR filing obligation.\n*   **FinCEN Guidance on SAR Filing:** Analysts should consult FinCEN's guidance documents, which interpret the BSA and its regulations. This guidance provides specific typologies and red flags, such as those related to cash-intensive businesses, structuring, and unusual fund movements.\n\nIn conclusion, the transaction's size and the complete depletion of the sender's account necessitate further investigation. A SAR filing should be considered if the investigation does not provide a satisfactory explanation, in accordance with the BSA and 31 CFR \u00a7 1020.320.",
+    "risk_score": 50,
+    "risk_band": "MEDIUM",
+    "risk_signals": [
+      "Amount $18,627.02 exceeds $10K CTR threshold (31 CFR \u00a7 1010.311)",
+      "Sender's account fully drained \u2014 placement-stage indicator",
+      "GraphRAG recommends SAR filing based on corpus",
+      "Structuring/smurfing typology identified"
+    ],
+    "recommended_actions": [
+      "Refer to compliance team for analyst review",
+      "Document findings in case management system",
+      "Monitor account for additional suspicious patterns"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1020.320",
+      "31 U.S.C. \u00a7 5318",
+      "FinCEN guidance"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nA CASH_OUT of $18,627.02 was processed from account C175961135 to account C1711105800. The sender's balance moved from $18,627.02 to $0.00; the receiver's balance moved from $147,251.58 to $165,878.60.\n\nCompliance analysis indicates: As an AML compliance analyst, I have analyzed the provided transaction against FinCEN guidance. Here is my assessment:  ### 1. Money Laundering Typologies  The transaction involves a significant cash-out of $18,627.02 from account C175961135, which completely depletes its balance to $0.00. The funds are then transferred to account C1711105800, increasing its balance to $165,878.60. While the trans...\n\nThis activity warrants enhanced monitoring and analyst review pursuant to applicable BSA/AML procedures.",
+    "latency_seconds": 21.83,
+    "tokens": 3083,
+    "from_cache": false
+  },
+  "5da21e4da95042eef86be7e0fcb93802": {
+    "case_id": "CASE-1779006563",
+    "generated_at": "2026-05-17T13:59:23.256494",
+    "input_type": "transaction",
+    "input_data": {
+      "type": "CASH_OUT",
+      "amount": 454859.39,
+      "nameOrig": "C1274887619",
+      "nameDest": "C2146670328",
+      "oldbalanceOrg": 0.0,
+      "newbalanceOrig": 0.0,
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 454859.39
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, I have analyzed the provided transaction against FinCEN guidance. The transaction involves a CASH_OUT of $454,859.39 from account C1274887619 to account C2146670328. Both the sender and receiver accounts had a balance of $0.00 before and after the transaction, with the receiver's balance temporarily showing the full amount during the transaction.\n\n**1. Money Laundering Typologies:**\n\n*   **Structuring/Smurfing:** The sudden influx of a large sum into a zero-balance account, followed by an immediate cash-out, could indicate an attempt to move illicit funds quickly and avoid detection. The sender account also ending at $0.00 is suspicious.\n*   **Layering:** The rapid movement of funds from a zero-balance account and the subsequent large cash-out suggest an effort to obscure the origin and ownership of the funds.\n*   **Integration (Potential):** While this transaction is a cash-out, it is often a step towards integrating funds back into the legitimate economy, with the large cash amount making tracing difficult.\n\n**2. Whether a SAR should be filed:**\n\nA Suspicious Activity Report (SAR) should be filed due to several indicators:\n\n*   **Unusual Transaction Size:** The cash-out amount of $454,859.39 is significant.\n*   **Zero Balance Accounts:** The use of accounts with zero balances before and after the transaction is highly unusual and suggests they are being used solely as conduits.\n*   **Lack of Apparent Legitimate Purpose:** Without further context, a large cash-out from a zero-balance account lacks a clear justification.\n*   **Potential for Structuring:** The transaction's nature could indicate attempts to bypass reporting thresholds.\n\n**3. Which CFR or BSA citations apply:**\n\n*   **31 CFR \u00a7 1020.320 (Reporting of suspicious transactions):** This regulation mandates reporting for suspicious transactions of $5,000 or more that are suspected to involve illegal activities or attempts to hide funds. This transaction meets the monetary threshold and exhibits characteristics of illicit activity.\n*   **31 CFR \u00a7 1010.370 (Reports relating to currency transactions):** While this is a cash-out, the preceding activity might have involved currency transactions structured to avoid reporting. Large cash-outs can be associated with illicit activities.\n*   **Bank Secrecy Act (BSA) of 1970:** This foundational legislation requires financial institutions to aid in detecting and preventing money laundering. The reporting requirements under the BSA, including SARs, are designed to combat financial crimes, and this transaction falls under its purview.\n\n**Recommendation:** File a SAR immediately, detailing all known transaction information, account details, and observed suspicious indicators. Further investigation into the source and ultimate destination of the funds is recommended.",
+    "risk_score": 55,
+    "risk_band": "MEDIUM",
+    "risk_signals": [
+      "Amount $454,859.39 exceeds $10K CTR threshold (31 CFR \u00a7 1010.311)",
+      "Receiver account had zero balance \u2014 potential mule account",
+      "Single-transaction amount unusually large",
+      "GraphRAG recommends SAR filing based on corpus",
+      "Structuring/smurfing typology identified"
+    ],
+    "recommended_actions": [
+      "Refer to compliance team for analyst review",
+      "Document findings in case management system",
+      "Monitor account for additional suspicious patterns"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1020.320",
+      "31 CFR \u00a7 1010.370",
+      "FinCEN guidance"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nA CASH_OUT of $454,859.39 was processed from account C1274887619 to account C2146670328. The sender's balance moved from $0.00 to $0.00; the receiver's balance moved from $0.00 to $454,859.39.\n\nCompliance analysis indicates: As an AML compliance analyst, I have analyzed the provided transaction against FinCEN guidance. The transaction involves a CASH_OUT of $454,859.39 from account C1274887619 to account C2146670328. Both the sender and receiver accounts had a balance of $0.00 before and after the transaction, with the receiver's balance temporarily showing the full amount during the transaction.  **1. Money Launderin...\n\nThis activity warrants enhanced monitoring and analyst review pursuant to applicable BSA/AML procedures.",
+    "latency_seconds": 32.61,
+    "tokens": 2408,
+    "from_cache": false
+  },
+  "cbd7bdf1f88bb6a574af82c41ee97d35": {
+    "case_id": "CASE-1779010668",
+    "generated_at": "2026-05-17T15:07:48.231350",
+    "input_type": "transaction",
+    "input_data": {
+      "type": "CASH_OUT",
+      "amount": 2806.0,
+      "nameOrig": "C2101527076",
+      "nameDest": "C1007251739",
+      "oldbalanceOrg": 2806.0,
+      "newbalanceOrig": 0.0,
+      "oldbalanceDest": 26202.0,
+      "newbalanceDest": 0.0
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, I have reviewed the provided transaction details. Here's an analysis based on FinCEN guidance:\n\n**1. Money Laundering Typologies:**\n\n*   **Structuring/Smurfing:** The transaction amount of $2,806.00 is below the typical $10,000 threshold for Currency Transaction Reports (CTRs). However, the complete depletion of both the sender's and receiver's account balances to $0.00 suggests a potential attempt to move funds quickly and obscure their origin or destination. If this is part of a larger pattern of smaller transactions designed to avoid reporting thresholds, it would be classified as structuring.\n*   **Placement/Layering (Potential):** The CASH_OUT itself can be considered a form of placement if the funds originated from illicit activities. The subsequent emptying of the receiver's balance could be part of a layering strategy to distance the funds from their source.\n\n**2. Whether a SAR should be filed:**\n\n**Yes, a Suspicious Activity Report (SAR) should likely be filed.** While the transaction amount alone does not mandate reporting, several factors raise suspicion:\n\n*   **Complete Depletion of Balances:** The fact that both the sender's ($2,806.00 -> $0.00) and receiver's ($26,202.00 -> $0.00) accounts were completely emptied in a single transaction is highly unusual. This indicates a deliberate effort to move all available funds, which is a red flag for illicit activity.\n*   **Lack of Clear Business Purpose:** Without additional context, a sudden and complete cash-out from two accounts lacks a clear business or apparent lawful purpose. This is not typical financial activity and warrants further investigation.\n*   **Potential for Structuring:** As noted above, if this transaction is part of a pattern aimed at evading reporting requirements, it is a strong indicator of suspicious activity.\n\n**3. Which CFR or BSA citations apply:**\n\n*   **Bank Secrecy Act (BSA):** This is the foundational legislation requiring financial institutions to aid in detecting and preventing money laundering.\n    *   **31 CFR \u00a7 1020.320 (Reporting of suspicious transactions):** This regulation requires financial institutions to file a SAR for any transaction or series of transactions totaling $5,000 or more (or $2,000 for money services businesses) if the institution knows, suspects, or has reason to suspect that the transaction:\n        *   Involves funds derived from illegal activities or is intended to hide or disguise such funds.\n        *   Is designed to evade BSA regulations or reporting requirements.\n        *   Has no business or apparent lawful purpose, or is not typical for the customer, and no reasonable explanation can be found after examining available background information.\n*   **FinCEN Guidance:** FinCEN provides guidance that interprets the BSA. Their advisories consistently emphasize the importance of identifying unusual transaction patterns, lack of legitimate purpose, and potential structuring. The guidance stresses considering the totality of circumstances rather than focusing solely on individual transaction amounts.",
+    "risk_score": 35,
+    "risk_band": "LOW",
+    "risk_signals": [
+      "Sender's account fully drained \u2014 placement-stage indicator",
+      "GraphRAG recommends SAR filing based on corpus",
+      "Structuring/smurfing typology identified"
+    ],
+    "recommended_actions": [
+      "No immediate action required",
+      "Continue normal transaction monitoring"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1020.320",
+      "FinCEN guidance"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nA CASH_OUT of $2,806.00 was processed from account C2101527076 to account C1007251739. The sender's balance moved from $2,806.00 to $0.00; the receiver's balance moved from $26,202.00 to $0.00.\n\nCompliance analysis indicates: As an AML compliance analyst, I have reviewed the provided transaction details. Here's an analysis based on FinCEN guidance:  **1. Money Laundering Typologies:**  *   **Structuring/Smurfing:** The transaction amount of $2,806.00 is below the typical $10,000 threshold for Currency Transaction Reports (CTRs). However, the complete depletion of both the sender's and receiver's account balances to $0....\n\nThis activity falls within expected transaction parameters and requires no immediate action.",
+    "latency_seconds": 23.17,
+    "tokens": 2472,
+    "from_cache": false
+  },
+  "cd155afd05c2e2761b9f07f49020584c": {
+    "case_id": "CASE-1779017796",
+    "generated_at": "2026-05-17T17:06:36.268641",
+    "input_type": "entity",
+    "input_data": {
+      "name": "BANCO NACIONAL DE CUBA"
+    },
+    "entity_check": {
+      "sender_matches": [
+        {
+          "name": "BANCO NACIONAL DE CUBA",
+          "score": 100,
+          "program": "CUBA",
+          "type": "\u2014",
+          "sdn_number": 306,
+          "remarks": "a.k.a. 'BNC'."
+        },
+        {
+          "name": "INSTITUTO NACIONAL DE TURISMO DE CUBA",
+          "score": 84,
+          "program": "CUBA",
+          "type": "\u2014",
+          "sdn_number": 1042,
+          "remarks": null
+        }
+      ],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, when an entity like 'BANCO NACIONAL DE CUBA' is flagged, it requires a comprehensive review of Anti-Money Laundering (AML) and Counter-Financing of Terrorism (CFT) considerations. \n\n**AML/CFT Considerations:**\n\n*   **Jurisdictional Risk:** Cuba's political and economic system, potential for state-sponsored illicit activities, and varying international cooperation can present specific AML/CFT risks. As the central bank, Banco Nacional de Cuba is a critical institution, and any association with it may carry heightened risk.\n*   **Sanctions and Embargoes:** Historical sanctions and embargoes against Cuba necessitate vigilance regarding potential violations, which can be predicate offenses for money laundering.\n*   **Correspondent Banking:** If Banco Nacional de Cuba engages in correspondent banking, these relationships require enhanced due diligence due to the inherent risks of dealing with foreign financial institutions, particularly those in jurisdictions with weaker AML/CFT frameworks.\n*   **Transparency and Beneficial Ownership:** Understanding the ultimate beneficial owners of accounts or transactions involving Banco Nacional de Cuba is crucial, as a lack of transparency can be exploited for illicit purposes.\n*   **Reporting Obligations:** Financial institutions must be aware of their obligations to report suspicious activities (SARs) or other relevant information to their respective Financial Intelligence Units (FIUs), especially when transactions involve entities or individuals linked to Cuba.\n\n**Due Diligence Requirements:**\n\n*   **Enhanced Due Diligence (EDD):** Given the potential risks associated with a state-owned central bank in a jurisdiction with elevated AML/CFT concerns, EDD is paramount. This includes:\n    *   Verifying information about Banco Nacional de Cuba's business nature.\n    *   Identifying and verifying senior management and key personnel.\n    *   Understanding the source of funds and wealth of the institution and its associated entities.\n    *   Conducting ongoing monitoring of the business relationship, including transaction monitoring, to ensure consistency with the entity's known profile.\n    *   Obtaining senior management approval for establishing or continuing the business relationship.\n*   **Customer Identification Program (CIP):** Robust CIP procedures are essential to identify and verify Banco Nacional de Cuba as a customer or counterparty.\n*   **Risk Assessment:** A comprehensive risk assessment should be conducted to determine the risk level posed by any relationship or transaction involving Banco Nacional de Cuba, considering factors like transaction nature, fund volume, involved jurisdictions, and connected individuals or entities.\n\n**Applicable Regulatory Citations:**\n\nWhile specific citations vary by jurisdiction, general principles and common frameworks include:\n\n*   **Financial Action Task Force (FATF) Recommendations:** Key recommendations include:\n    *   Recommendation 1 (Risk Assessment and Application of a Risk-Based Approach)\n    *   Recommendation 10 (Customer Due Diligence)\n    *   Recommendation 11 (Record Keeping)\n    *   Recommendation 12 (Correspondent Relationships)\n    *   Recommendation 24 (Transparency and Beneficial Ownership)\n    *   Recommendation 35 (International Cooperation and Coordination)\n*   **Bank Secrecy Act (BSA) in the United States:** Mandates customer identification, SARs, and due diligence for correspondent accounts (e.g., 31 CFR Part 1010 and 31 CFR Part 1020).\n*   **European Union's Anti-Money Laundering Directives (e.g., AMLD5, AMLD6):** Provide a framework for AML/CFT measures across EU member states.\n*   **Local AML/CFT Laws and Regulations:** Specific national legislation, such as the UK's Proceeds of Crime Act 2002 and the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, must be consulted.\n\nIn summary, flagging Banco Nacional de Cuba necessitates heightened awareness of jurisdictional risks, potential sanctions implications, and the application of robust enhanced due diligence measures in accordance with international standards and local regulations.",
+    "risk_score": 70,
+    "risk_band": "HIGH",
+    "risk_signals": [
+      "Sender name matches OFAC SDN 'BANCO NACIONAL DE CUBA' (100% confidence, CUBA)"
+    ],
+    "recommended_actions": [
+      "File Suspicious Activity Report (SAR) within 30 calendar days per 31 CFR \u00a7 1020.320",
+      "Freeze or restrict the account pending investigation",
+      "Escalate to senior compliance officer for review",
+      "Conduct Enhanced Due Diligence (EDD) on all parties"
+    ],
+    "regulatory_citations": [],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nCounterparty name matches OFAC SDN entity 'BANCO NACIONAL DE CUBA' under the CUBA sanctions program at 100% fuzzy-match confidence. This designation requires further screening and potential transaction blocking.\n\nCompliance analysis indicates: As an AML compliance analyst, when an entity like 'BANCO NACIONAL DE CUBA' is flagged, it requires a comprehensive review of Anti-Money Laundering (AML) and Counter-Financing of Terrorism (CFT) considerations.   **AML/CFT Considerations:**  *   **Jurisdictional Risk:** Cuba's political and economic system, potential for state-sponsored illicit activities, and varying international cooperation can ...\n\nBased on the combined risk signals, this activity warrants the filing of a Suspicious Activity Report (SAR) within 30 calendar days, pursuant to 31 CFR \u00a7 1020.320.",
+    "latency_seconds": 20.41,
+    "tokens": 2705,
+    "from_cache": false
+  },
+  "2d2f9e4c094e15b8e3df1521dc9b9dd6": {
+    "case_id": "CASE-1779018003",
+    "generated_at": "2026-05-17T17:10:03.410003",
+    "input_type": "scenario",
+    "input_data": {
+      "scenario": "A wire of $1.8M came from a UK-registered LLP whose beneficial owner records\nin Companies House show only nominee directors based in Belize. The funds\nwere within 48 hours forwarded to two BVI-registered entities, then\nconsolidated into a single account at a Cyprus bank held by a Russian\nnational who appears on at least one open-source PEP database."
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, this scenario presents several significant red flags requiring immediate attention and robust compliance actions. The transaction involves a complex web of offshore entities and a Politically Exposed Person (PEP), increasing the risk of money laundering and terrorist financing.\n\n**Red Flags Identified:**\n\n1.  **UK-registered LLP with Nominee Directors in Belize:** The use of nominee directors in a jurisdiction known for secrecy (Belize) for the beneficial ownership of a UK-registered entity is a major red flag. This structure obscures the true beneficial owners, making it difficult to ascertain the source of funds and the ultimate beneficiaries.\n    *   **Regulatory Citation:** This practice can be indicative of attempts to circumvent beneficial ownership transparency requirements, potentially violating regulations such as the UK's Companies Act 2006 (regarding PSCs) and international standards like the Financial Action Task Force (FATF) Recommendations on Beneficial Ownership Transparency (Recommendation 24).\n\n2.  **Rapid Forwarding of Funds to BVI-registered Entities:** The swift movement of $1.8M within 48 hours to two British Virgin Islands (BVI)-registered entities is highly suspicious. BVI is also a jurisdiction often associated with offshore financial activities and can be used for layering funds.\n    *   **Regulatory Citation:** This rapid movement of funds through multiple offshore jurisdictions can be a hallmark of money laundering, aiming to distance the illicit proceeds from their origin. This aligns with typologies identified by FATF and national AML/CFT guidelines.\n\n3.  **Consolidation into a Cyprus Bank Account:** Consolidating funds into a single account at a Cyprus bank, while Cyprus is an EU member, can still be a point of concern when combined with other risk factors, especially if the ultimate beneficial owner is a PEP.\n    *   **Regulatory Citation:** While not inherently suspicious, the location of the account in conjunction with other red flags necessitates enhanced due diligence. EU AML Directives (e.g., AMLD5/AMLD6) require robust customer due diligence and risk-based approaches.\n\n4.  **Russian National as Account Holder on PEP Database:** The account holder being a Russian national listed on an open-source PEP database is a critical red flag. PEPs, by definition, are individuals who hold or have held a prominent public function, and their associates, posing a higher risk of involvement in bribery and corruption.\n    *   **Regulatory Citation:** FATF Recommendation 22 (Public Officials in Foreign Countries) and Recommendation 23 (International Cooperation and Technical Assistance) mandate enhanced due diligence for PEPs. National regulations, such as the Bank Secrecy Act (BSA) in the US or similar legislation in other jurisdictions, require financial institutions to identify and apply enhanced scrutiny to PEPs and their related parties.\n\n**Recommended Compliance Actions:**\n\n1.  **Immediate Enhanced Due Diligence (EDD) on all parties:** Conduct thorough EDD on the UK-registered LLP, its directors (nominee or otherwise), the beneficial owners (if discoverable), the two BVI-registered entities, and the Russian national PEP.\n    *   **Action:** Investigate the source of the $1.8M. Obtain and scrutinize supporting documentation (invoices, contracts, etc.) for the transaction. Verify the business activities and legitimacy of the UK LLP and BVI entities. Research the Russian national PEP's background, political exposure, and any known associations.\n    *   **Regulatory Citation:** FATF Recommendation 10 (Customer Due Diligence), Recommendation 11 (Record Keeping), and Recommendation 12 (Politically Exposed Persons). National AML laws and regulations (e.g., 31 CFR \u00a7 1010.610 for the US, or equivalent in other jurisdictions).\n\n2.  **Transaction Monitoring and Analysis:** Review all transaction history associated with the Cyprus bank account and the involved entities for any further suspicious patterns or related party transactions.\n    *   **Action:** Look for unusual transaction sizes, frequencies, or destinations. Identify any other PEPs or high-risk jurisdictions involved.\n    *   **Regulatory Citation:** FATF Recommendation 13 (Monitoring of Financial Transactions). National regulations requiring ongoing monitoring of customer accounts.\n\n3.  **Suspicious Activity Report (SAR) Filing:** Given the confluence of high-risk factors, a SAR should be filed with the relevant Financial Intelligence Unit (FIU).\n    *   **Action:** Document all findings, red flags, and due diligence efforts in the SAR. Ensure the SAR is filed promptly and accurately.\n    *   **Regulatory Citation:** 31 CFR \u00a7 1020.320 (for US banks) or equivalent reporting obligations under national AML/CFT legislation.\n\n4.  **Consider Account Restrictions or Termination:** Depending on the outcome of the EDD and SAR filing, consider placing restrictions on the account or terminating the banking relationship if the risks cannot be adequately mitigated.\n    *   **Action:** Follow internal policies and procedures for account closure and notification requirements.\n    *   **Regulatory Citation:** Internal bank policies and procedures, often guided by regulatory expectations for risk management and de-risking.\n\n5.  **Information Sharing (if applicable and legally permissible):** If the SAR filing triggers an investigation by law enforcement, cooperate fully and provide any requested information.\n    *   **Action:** Maintain clear communication channels with relevant authorities.\n    *   **Regulatory Citation:** National laws governing cooperation with law enforcement and FIUs.\n\nThis scenario demands a proactive and thorough approach to AML compliance to prevent the financial system from being exploited for illicit purposes.",
+    "risk_score": 15,
+    "risk_band": "LOW",
+    "risk_signals": [
+      "GraphRAG recommends SAR filing based on corpus"
+    ],
+    "recommended_actions": [
+      "No immediate action required",
+      "Continue normal transaction monitoring"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1010.610",
+      "31 CFR \u00a7 1020.320"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nCompliance analysis indicates: As an AML compliance analyst, this scenario presents several significant red flags requiring immediate attention and robust compliance actions. The transaction involves a complex web of offshore entities and a Politically Exposed Person (PEP), increasing the risk of money laundering and terrorist financing.  **Red Flags Identified:**  1.  **UK-registered LLP with Nominee Directors in Belize:** The...\n\nThis activity falls within expected transaction parameters and requires no immediate action.",
+    "latency_seconds": 20.63,
+    "tokens": 3189,
+    "from_cache": false
+  },
+  "f9247dbe539d234d30b5870acee07382": {
+    "case_id": "CASE-1779027417",
+    "generated_at": "2026-05-17T19:46:57.585069",
+    "input_type": "transaction",
+    "input_data": {
+      "type": "CASH_OUT",
+      "amount": 18627.02,
+      "nameOrig": "C175961135",
+      "nameDest": "C1711105800",
+      "oldbalanceOrg": 18627.02,
+      "newbalanceOrig": 0.0,
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 18627.02
+    },
+    "entity_check": {
+      "sender_matches": [],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, here's an analysis of the provided transaction against FinCEN guidance:\n\n### 1. Money Laundering Typologies\n\n*   **Structuring/Smurfing:** The cash-out of $18,627.02, while below the $10,000 Currency Transaction Report (CTR) threshold, could be indicative of structuring if it's part of a pattern of smaller transactions designed to avoid reporting requirements. The complete depletion of the sender's account in a single transaction also raises suspicion in this regard.\n*   **Placement:** If the funds originated from illicit activities, this transaction represents the removal of those funds from the financial system in cash form, which can then be reintroduced elsewhere. This is a common step in the placement phase of money laundering.\n*   **Commingling:** If the sender's account (C175961135) contained both legitimate and illicit funds, this large cash-out could be a method to mix and move these funds, making it more difficult to trace their origin.\n\n### 2. Whether a SAR Should Be Filed\n\nA Suspicious Activity Report (SAR) should be strongly considered for filing. The following factors contribute to this recommendation:\n\n*   **Significant Cash Withdrawal:** The amount of $18,627.02 is a substantial sum to be withdrawn in cash.\n*   **Complete Depletion of Sender Account:** The sender's account balance dropping from $18,627.02 to $0.00 in a single transaction is unusual and warrants investigation, especially if the account is typically used for regular activity or maintains a balance.\n*   **Lack of Clear Business Purpose:** The provided transaction details do not offer any context or explanation for this large cash-out. Without a legitimate business or personal reason, it raises suspicion.\n*   **Potential for Structuring:** As noted above, the transaction amount and the complete depletion of the account could indicate an attempt to evade reporting thresholds.\n\nFinCEN guidance emphasizes the importance of reporting suspicious activity based on the totality of circumstances, even if it doesn't precisely fit a defined typology or exceed a specific reporting threshold. A thorough review of the sender's account history, the source of the funds, and the recipient's activity would be crucial in making a final determination.\n\n### 3. Applicable CFR or BSA Citations\n\n*   **Bank Secrecy Act (BSA):** This is the foundational legislation requiring financial institutions to report suspicious activities. Key relevant sections include:\n    *   **31 CFR \u00a7 1020.311 (Reporting of suspicious transactions):** This regulation mandates the reporting of suspicious transactions involving $5,000 or more where the financial institution knows, suspects, or has reason to suspect that the funds are derived from illegal activities or are designed to evade BSA requirements.\n    *   **31 CFR \u00a7 1020.313 (Reports relating to currency transactions):** While this specific transaction is a cash-out and not a deposit subject to CTR reporting, the principles of monitoring and reporting large cash movements are relevant. The $10,000 CTR threshold serves as a benchmark, but SARs are required for suspicious activity regardless of CTR thresholds.\n*   **FinCEN Guidance:** While not a direct CFR citation, FinCEN issues numerous advisories and guidance documents that interpret the BSA. These documents are critical for AML compliance analysts and provide examples of red flags and suspicious activity, including guidance on identifying and reporting structuring.",
+    "risk_score": 60,
+    "risk_band": "MEDIUM",
+    "risk_signals": [
+      "Amount $18,627.02 exceeds $10K CTR threshold (31 CFR \u00a7 1010.311)",
+      "Sender's account fully drained \u2014 placement-stage indicator",
+      "Receiver account had zero balance \u2014 potential mule account",
+      "GraphRAG recommends SAR filing based on corpus",
+      "Structuring/smurfing typology identified"
+    ],
+    "recommended_actions": [
+      "Refer to compliance team for analyst review",
+      "Document findings in case management system",
+      "Monitor account for additional suspicious patterns"
+    ],
+    "regulatory_citations": [
+      "31 CFR \u00a7 1020.311",
+      "31 CFR \u00a7 1020.313",
+      "FinCEN guidance"
+    ],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nA CASH_OUT of $18,627.02 was processed from account C175961135 to account C1711105800. The sender's balance moved from $18,627.02 to $0.00; the receiver's balance moved from $0.00 to $18,627.02.\n\nCompliance analysis indicates: As an AML compliance analyst, here's an analysis of the provided transaction against FinCEN guidance:  ### 1. Money Laundering Typologies  *   **Structuring/Smurfing:** The cash-out of $18,627.02, while below the $10,000 Currency Transaction Report (CTR) threshold, could be indicative of structuring if it's part of a pattern of smaller transactions designed to avoid reporting requirements. The com...\n\nThis activity warrants enhanced monitoring and analyst review pursuant to applicable BSA/AML procedures.",
+    "latency_seconds": 17.51,
+    "tokens": 2573,
+    "from_cache": false
+  },
+  "55d1ea2df298f07c14cb4c60c6f1a21b": {
+    "case_id": "CASE-1779027435",
+    "generated_at": "2026-05-17T19:47:15.132979",
+    "input_type": "entity",
+    "input_data": {
+      "name": "ROSNEFT"
+    },
+    "entity_check": {
+      "sender_matches": [
+        {
+          "name": "OPEN JOINT-STOCK COMPANY ROSNEFT OIL COMPANY",
+          "score": 100,
+          "program": "UKRAINE-EO13662] [RUSSIA-EO14024",
+          "type": "\u2014",
+          "sdn_number": 17022,
+          "remarks": "Website www.rosneft.com; alt. Website www.rosneft.ru; Email Address postman@rosneft.ru; Executive Order 13662 Directive Determination - Subject to Directive 2; alt. Executive Order 13662 Directive Determination - Subject to Directive 4; Secondary sanctions risk: Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209; alt. Secondary sanctions risk: See Section 11 of Executive Order 14024.; Registration ID 1027700043502 (Russia); Tax ID No. 7706107510 (Russia); Government Gazette Number 00044428 (Russia); For more information on directives, please visit the following link: http://www.treasury.gov/resource-center/sanctions/Programs/Pages/ukraine.aspx#directives."
+        },
+        {
+          "name": "ROSNEFT TRADING S.A.",
+          "score": 100,
+          "program": "UKRAINE-EO13662] [VENEZUELA-EO13850",
+          "type": "\u2014",
+          "sdn_number": 18299,
+          "remarks": "Website www.rosneft.com; Executive Order 13662 Directive Determination - Subject to Directive 2; alt. Executive Order 13662 Directive Determination - Subject to Directive 4; Secondary sanctions risk: Ukraine-/Russia-Related Sanctions Regulations, 31 CFR 589.201 and/or 589.209; Tax ID No. CHE-309.842.573 (Switzerland); Registration Number CH-660.0.257.011-8 (Switzerland); For more information on directives, please visit the following link: http://www.treasury.gov/resource-center/sanctions/Programs/Pages/ukraine.aspx#directives.; Linked To: OPEN JOINT-STOCK COMPANY ROSNEFT OIL COMPANY."
+        }
+      ],
+      "receiver_matches": []
+    },
+    "graphrag_analysis": "As an AML compliance analyst, flagging an entity like ROSNEFT necessitates a comprehensive review of Anti-Money Laundering (AML) and Counter-Terrorist Financing (CFT) considerations. ROSNEFT, as a Russian state-owned oil company, presents significant AML/CFT risks primarily due to its high likelihood of being subject to international sanctions. These sanctions, imposed by jurisdictions such as the United States, European Union, and United Kingdom, stem from geopolitical events and pose severe penalties for non-compliance, including substantial fines, reputational damage, and potential criminal charges.\n\nBeyond sanctions, the oil and gas industry, especially state-owned enterprises, is inherently high-risk due to the substantial capital involved, complex supply chains, and potential for government influence, making it susceptible to corruption, bribery, and illicit financial flows. ROSNEFT's operations and ownership structure may also expose it to risks associated with countries or regions with weak AML/CFT regimes or those under international scrutiny. Furthermore, determining the ultimate beneficial owners (UBOs) of state-owned entities can be complex, requiring in-depth investigation to ensure transparency.\n\nGiven these factors, enhanced due diligence (EDD) is mandatory when dealing with ROSNEFT. This typically includes:\n\n*   **Source of Funds/Wealth Verification:** Investigating the origin of funds and wealth associated with ROSNEFT and its key individuals or associated entities.\n*   **Ownership Structure Analysis:** Mapping the complete ownership structure, including intermediaries and shell companies, to identify UBOs.\n*   **Sanctions Screening:** Conducting rigorous and ongoing screening against all relevant international sanctions lists (OFAC, EU, UN, UK, etc.), encompassing the entity, its directors, major shareholders, and associated individuals or entities.\n*   **Adverse Media Checks:** Performing comprehensive searches for negative news or adverse media related to ROSNEFT, its management, or its business dealings, focusing on allegations of corruption, fraud, sanctions violations, or other illicit activities.\n*   **Reputational Risk Assessment:** Evaluating the reputational risks associated with engaging with ROSNEFT, considering its industry, geographic location, and any past or ongoing controversies.\n*   **Nature and Purpose of the Relationship:** Clearly understanding the business rationale for any proposed or existing relationship with ROSNEFT and ensuring its legitimacy and alignment with the financial institution's risk appetite.\n*   **Ongoing Monitoring:** Implementing robust ongoing monitoring of transactions and activities involving ROSNEFT to detect any suspicious patterns or breaches of sanctions.\n\nApplicable regulatory citations, while jurisdiction-dependent, generally include:\n\n*   **United States:** The Bank Secrecy Act (BSA) mandates AML programs, Customer Identification Programs (CIP), and due diligence. Office of Foreign Assets Control (OFAC) Regulations, such as **31 CFR Part 587 - Russian Harmful Foreign Activities Sanctions Regulations**, are critical for sanctions compliance. The USA PATRIOT Act also requires due diligence on customers, including UBOs.\n*   **European Union:** AML Directives (e.g., 5th and 6th AML Directives) mandate risk-based approaches, CDD, and EDD, with an emphasis on beneficial ownership transparency. EU Sanctions Regulations, such as **Council Regulation (EU) No 269/2014**, prohibit transactions with designated entities and individuals.\n*   **United Kingdom:** The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (MLRs) require CDD and EDD. The Sanctions and Anti-Money Laundering Act 2018 provides the framework for sanctions enforcement. The Financial Conduct Authority (FCA) Handbook also contains relevant AML/CFT guidance.\n\nIn summary, flagging ROSNEFT triggers a high-risk alert requiring comprehensive EDD, strict sanctions compliance, and adherence to all applicable AML/CFT regulations in the relevant jurisdiction.",
+    "risk_score": 70,
+    "risk_band": "HIGH",
+    "risk_signals": [
+      "Sender name matches OFAC SDN 'OPEN JOINT-STOCK COMPANY ROSNEFT OIL COMPANY' (100% confidence, UKRAINE-EO13662] [RUSSIA-EO14024)"
+    ],
+    "recommended_actions": [
+      "File Suspicious Activity Report (SAR) within 30 calendar days per 31 CFR \u00a7 1020.320",
+      "Freeze or restrict the account pending investigation",
+      "Escalate to senior compliance officer for review",
+      "Conduct Enhanced Due Diligence (EDD) on all parties"
+    ],
+    "regulatory_citations": [],
+    "sar_narrative": "On May 17, 2026, the following activity was identified for compliance review.\n\nCounterparty name matches OFAC SDN entity 'OPEN JOINT-STOCK COMPANY ROSNEFT OIL COMPANY' under the UKRAINE-EO13662] [RUSSIA-EO14024 sanctions program at 100% fuzzy-match confidence. This designation requires further screening and potential transaction blocking.\n\nCompliance analysis indicates: As an AML compliance analyst, flagging an entity like ROSNEFT necessitates a comprehensive review of Anti-Money Laundering (AML) and Counter-Terrorist Financing (CFT) considerations. ROSNEFT, as a Russian state-owned oil company, presents significant AML/CFT risks primarily due to its high likelihood of being subject to international sanctions. These sanctions, imposed by jurisdictions such as the...\n\nBased on the combined risk signals, this activity warrants the filing of a Suspicious Activity Report (SAR) within 30 calendar days, pursuant to 31 CFR \u00a7 1020.320.",
+    "latency_seconds": 18.52,
+    "tokens": 2678,
+    "from_cache": false
+  }
+}

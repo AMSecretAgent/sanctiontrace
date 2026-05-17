@@ -1,0 +1,94 @@
+{
+  "scores": [
+    {
+      "id": "q01",
+      "difficulty": "1-hop",
+      "passed": true,
+      "reason": "The model correctly identified the acronym and its parent department, mirroring the ground truth."
+    },
+    {
+      "id": "q02",
+      "difficulty": "1-hop",
+      "passed": true,
+      "reason": "The model correctly identifies the $10,000 threshold for CTR filings."
+    },
+    {
+      "id": "q03",
+      "difficulty": "1-hop",
+      "passed": true,
+      "reason": "The model correctly identifies the Bank Secrecy Act as the relevant US law."
+    },
+    {
+      "id": "q11",
+      "difficulty": "2-hop",
+      "passed": true,
+      "reason": "The model correctly identifies FinCEN as the administrator of the BSA and accurately lists the key filings it administers."
+    },
+    {
+      "id": "q12",
+      "difficulty": "2-hop",
+      "passed": true,
+      "reason": "The model correctly identified Tornado Cash and the Lazarus Group as the sanctioned service and its primary user, respectively."
+    },
+    {
+      "id": "q13",
+      "difficulty": "2-hop",
+      "passed": true,
+      "reason": "The model accurately identifies the act, its namesake, and its authorized sanctions, with a minor date discrepancy for Magnitsky's death."
+    },
+    {
+      "id": "q21",
+      "difficulty": "3-hop",
+      "passed": true,
+      "reason": "The model accurately identifies common cryptocurrencies, sanctioned mixing services, and associated countries."
+    },
+    {
+      "id": "q22",
+      "difficulty": "3-hop",
+      "passed": false,
+      "reason": "The model answer omits specific countries involved in the money flow and the mention of the film financed."
+    },
+    {
+      "id": "q23",
+      "difficulty": "3-hop",
+      "passed": false,
+      "reason": "The model missed specific details about asset transfers to family members and the timing of those transfers in relation to the invasion."
+    },
+    {
+      "id": "q31",
+      "difficulty": "4-hop",
+      "passed": false,
+      "reason": "The model incorrectly states that the ground truth does not contain the answer, when all the requested information is present."
+    },
+    {
+      "id": "q32",
+      "difficulty": "4-hop",
+      "passed": false,
+      "reason": "The model failed to identify specific red flags, transshipment countries, or targeted US-origin goods as outlined in the ground truth."
+    },
+    {
+      "id": "q33",
+      "difficulty": "4-hop",
+      "passed": false,
+      "reason": "The model failed to extract information that was clearly present in the ground truth."
+    },
+    {
+      "id": "q36",
+      "difficulty": "hybrid-graph-text",
+      "passed": false,
+      "reason": "The model fails to identify specific PaySim transactions and relies on hypothetical examples, not actual data analysis."
+    },
+    {
+      "id": "q37",
+      "difficulty": "hybrid-graph-text",
+      "passed": false,
+      "reason": "The model failed to perform the requested name matching against the OFAC SDN list, which was the core of the question."
+    },
+    {
+      "id": "q38",
+      "difficulty": "hybrid-graph-text",
+      "passed": false,
+      "reason": "The model failed to identify structuring even though the question provided a clear definition and the task implies the data should contain examples."
+    }
+  ]
+}
