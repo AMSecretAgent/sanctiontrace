@@ -6,7 +6,7 @@
 
 Built for the **TigerGraph GraphRAG Inference Hackathon 2026**. Solo build, 7 days.
 
-[**Live demo**](https://sanctiontrace.netlify.app) · [**Demo video**](https://youtu.be/YOUR_VIDEO_ID) · [**Write-up**](YOUR_BLOG_URL)
+[**Live demo**](https://sanctiontrace.netlify.app) · [**Demo video**](https://drive.google.com/file/d/15T0_BNO0UuPUVRALNY6rW30HWJro-kev/view?usp=drive_link) · [**Write-up**](https://medium.com/@mishakansha.01/my-first-time-building-with-tigergraph-graphrag-7df4b3054c9f)
 
 ---
 
