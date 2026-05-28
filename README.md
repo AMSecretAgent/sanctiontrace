@@ -1,6 +1,6 @@
 # SanctionTrace
 
-> **Graph-grounded AML compliance.** Drop in a transaction, entity, or scenario.
+> **Graph-grounded AML compliance.** Drop in a transaction, entity, or scenario->
 > Get a SAR-ready case file — OFAC sanctions check, risk score, regulatory
 > citations, narrative draft — in 20 seconds.
 
